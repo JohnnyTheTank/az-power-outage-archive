@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "GARKANE",
+        "scraped_at": "2026-12-12 10:07:11 MST",
+        "source": "GARKANE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 16,
+        "total_customers": 16864
+    },
+    "outages": [
+        {
+            "latitude": 36.95985809937021,
+            "longitude": -112.98200263157071,
+            "customers": 12,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2026-12-12 08:31:45 MST",
+            "etr": null,
+            "incident_id": "305780"
+        },
+        {
+            "latitude": 36.96013804283355,
+            "longitude": -112.98571267369464,
+            "customers": 4,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2026-12-12 08:31:45 MST",
+            "etr": null,
+            "incident_id": "305782"
+        }
+    ]
+}
