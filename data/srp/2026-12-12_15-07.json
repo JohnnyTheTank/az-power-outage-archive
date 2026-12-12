@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-12 15:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 33.463065440110796,
+            "longitude": -112.255344484763,
+            "boundary": "S 95TH  AVE TO N 86TH  DR AND W MCDOWELL  RD TO W ROOSEVELT  ST",
+            "customers": 1,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-12 14:48 MST",
+            "etr": "2026-12-12 16:48 MST"
+        }
+    ]
+}
