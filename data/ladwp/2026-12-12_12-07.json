@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-12 12:07:50 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 915
+    },
+    "outages": [
+        {
+            "latitude": 34.108755000000016,
+            "longitude": -118.28258399999999,
+            "city": "LOS FELIZ",
+            "customers": 51,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-12 16:00:00 MST"
+        },
+        {
+            "latitude": 34.17151000000007,
+            "longitude": -118.423364,
+            "city": "SHERMAN OAKS",
+            "customers": 772,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-12 18:00:00 MST"
+        },
+        {
+            "latitude": 34.167472000000025,
+            "longitude": -118.43155399999995,
+            "city": "SHERMAN OAKS",
+            "customers": 39,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-12 14:30:00 MST"
+        },
+        {
+            "latitude": 34.16575500000005,
+            "longitude": -118.43162699999998,
+            "city": "SHERMAN OAKS",
+            "customers": 53,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-12 14:30:00 MST"
+        }
+    ]
+}
