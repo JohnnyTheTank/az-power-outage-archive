@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-13 03:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 2551
+    },
+    "outages": [
+        {
+            "latitude": 34.949776769732665,
+            "longitude": -111.64200933490932,
+            "city": "Munds Park",
+            "boundary": "Sequoia Dr. and Pintail to Penguin Pl.",
+            "customers": 12,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-12 14:32:00 MST",
+            "etr": "2026-12-13 00:30:00 MST"
+        },
+        {
+            "latitude": 33.48631546124277,
+            "longitude": -112.46773293771217,
+            "city": "Litchfield Park",
+            "boundary": "Camelback Rd. to McDowell Rd. and 195th Ave. to Citrus Rd.",
+            "customers": 2539,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-12 19:04:00 MST",
+            "etr": "2026-12-12 21:20:00 MST"
+        }
+    ]
+}
