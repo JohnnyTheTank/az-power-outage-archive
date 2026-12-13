@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-13 14:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 73
+    },
+    "outages": [
+        {
+            "latitude": 33.752703442873255,
+            "longitude": -111.7827575646775,
+            "boundary": "WESTERN BOUNDS OF SERVICE TERRITORY TO N 144TH  ST AND E MONTGOMERY  RD TO E RIO VERDE  DR",
+            "customers": 63,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-13 07:34 MST",
+            "etr": "2026-12-13 16:00 MST"
+        },
+        {
+            "latitude": 33.54976748564875,
+            "longitude": -112.2151978337835,
+            "boundary": "N 75TH  AVE TO N 71ST  AVE AND W NORTHERN  AVE TO W ORANGEWOOD  AVE",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-13 13:05 MST",
+            "etr": "2026-12-13 15:03 MST"
+        },
+        {
+            "latitude": 33.564635669682644,
+            "longitude": -112.09192507267801,
+            "boundary": "N 19TH  AVE TO N 7TH  AVE AND W DUNLAP  AVE TO W BUTLER  DR",
+            "customers": 6,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-13 13:58 MST",
+            "etr": "2026-12-13 15:56 MST"
+        }
+    ]
+}
