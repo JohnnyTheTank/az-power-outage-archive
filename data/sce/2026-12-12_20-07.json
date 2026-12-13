@@ -1,0 +1,134 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-12 20:07:34 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 10,
+        "customers_affected": 692
+    },
+    "outages": [
+        {
+            "latitude": 35.10186364304767,
+            "longitude": -118.66132142780307,
+            "city": "STALLION SPRINGS",
+            "boundary": "Kern County",
+            "customers": 117,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-12 10:00:00 MST",
+            "etr": "2026-12-12 21:30:00 MST",
+            "incident_id": "137035168"
+        },
+        {
+            "latitude": 35.85308837238331,
+            "longitude": -116.2174187216254,
+            "city": "TECOPA",
+            "boundary": "Inyo County",
+            "customers": 145,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-12 18:44:33 MST",
+            "etr": "2026-12-12 22:00:00 MST",
+            "incident_id": "137084905"
+        },
+        {
+            "latitude": 33.87109390101877,
+            "longitude": -118.29509791196156,
+            "city": "GARDENA",
+            "boundary": "Los Angeles County",
+            "customers": 285,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-12 12:34:30 MST",
+            "etr": "2026-12-13 01:00:00 MST",
+            "incident_id": "137083724"
+        },
+        {
+            "latitude": 34.21383279138551,
+            "longitude": -117.50068581961533,
+            "city": "Unincorporated Area",
+            "boundary": "San Bernardino County",
+            "customers": 4,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-08 09:00:00 MST",
+            "etr": "2026-12-16 17:00:00 MST",
+            "incident_id": "136979060"
+        },
+        {
+            "latitude": 34.25948784310539,
+            "longitude": -118.78113491513537,
+            "city": "SIMI VALLEY",
+            "boundary": "Ventura County",
+            "customers": 9,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-12 18:50:14 MST",
+            "etr": "2026-12-13 01:30:00 MST",
+            "incident_id": "137085058"
+        },
+        {
+            "latitude": 34.3998664561557,
+            "longitude": -118.53754839307379,
+            "city": "SANTA CLARITA",
+            "boundary": "Los Angeles County",
+            "customers": 10,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-12 13:02:16 MST",
+            "etr": null,
+            "incident_id": "137083796"
+        },
+        {
+            "latitude": 34.418720582291,
+            "longitude": -118.67831552368439,
+            "city": "Unincorporated Area",
+            "boundary": "Los Angeles County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-12 16:11:19 MST",
+            "etr": "2026-12-13 11:00:00 MST",
+            "incident_id": "136993588"
+        },
+        {
+            "latitude": 33.74207837450653,
+            "longitude": -117.84613516209764,
+            "city": "SANTA ANA",
+            "boundary": "Orange County",
+            "customers": 85,
+            "cause": "Traffic Accident",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-12 17:25:23 MST",
+            "etr": "2026-12-13 01:00:00 MST",
+            "incident_id": "137084740"
+        },
+        {
+            "latitude": 34.084989908922715,
+            "longitude": -117.83607957891068,
+            "city": "SAN DIMAS",
+            "boundary": "Los Angeles County",
+            "customers": 29,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-12 12:09:04 MST",
+            "etr": "2026-12-13 00:00:00 MST",
+            "incident_id": "137083629"
+        },
+        {
+            "latitude": 33.85674969992962,
+            "longitude": -118.36835686187126,
+            "city": "TORRANCE",
+            "boundary": "Los Angeles County",
+            "customers": 7,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-12 18:16:00 MST",
+            "etr": "2026-12-12 23:00:00 MST",
+            "incident_id": "137084877"
+        }
+    ]
+}
