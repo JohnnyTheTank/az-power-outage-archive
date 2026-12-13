@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-13 01:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 12
+    },
+    "outages": [
+        {
+            "latitude": 34.949776769732665,
+            "longitude": -111.64200933490932,
+            "city": "Munds Park",
+            "boundary": "Sequoia Dr. and Pintail to Penguin Pl.",
+            "customers": 12,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-12 14:32:00 MST",
+            "etr": "2026-12-12 20:30:00 MST"
+        }
+    ]
+}
