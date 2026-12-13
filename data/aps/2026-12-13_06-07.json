@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-13 06:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 20
+    },
+    "outages": [
+        {
+            "latitude": 33.48631546124277,
+            "longitude": -112.46773293771217,
+            "city": "Litchfield Park",
+            "boundary": "Camelback Rd. to McDowell Rd. and 195th Ave. to Citrus Rd.",
+            "customers": 20,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-12 19:04:00 MST",
+            "etr": "2026-12-13 02:15:00 MST"
+        }
+    ]
+}
