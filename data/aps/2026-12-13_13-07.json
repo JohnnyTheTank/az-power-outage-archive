@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-13 13:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 31
+    },
+    "outages": [
+        {
+            "latitude": 34.750587302280636,
+            "longitude": -111.89415065984697,
+            "city": "Cornville",
+            "boundary": "Page Springs Rd and East Willow Point Rd",
+            "customers": 31,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 03:47:00 MST",
+            "etr": "2026-12-13 07:00:00 MST"
+        }
+    ]
+}
