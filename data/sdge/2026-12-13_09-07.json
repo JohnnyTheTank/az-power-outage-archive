@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "SDGE",
+        "scraped_at": "2026-12-13 09:07:11 MST",
+        "source": "SDGE Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 0,
+        "total_customers": 1554317
+    },
+    "outages": [
+        {
+            "latitude": 32.74358,
+            "longitude": -117.23943,
+            "customers": 0,
+            "cause": "Our equipment has been damaged and our crews need to make repairs.",
+            "comments": null,
+            "start_time": "2026-12-13 01:51:00 MST",
+            "etr": "2026-12-13 10:30:00 MST",
+            "incident_id": null
+        }
+    ]
+}
