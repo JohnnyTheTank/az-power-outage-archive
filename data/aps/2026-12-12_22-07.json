@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-12 22:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 24
+    },
+    "outages": [
+        {
+            "latitude": 33.533852621829176,
+            "longitude": -112.08130303317833,
+            "city": "Phoenix",
+            "boundary": "Ocotillo Rd. to McLennan Blvd. and 7th Ave. to 3rd Dr.",
+            "customers": 12,
+            "cause": "Blown fuse",
+            "comments": "Our crews are working to restore the electrical equipment issue caused by a blown fuse.",
+            "start_time": "2026-12-12 11:41:00 MST",
+            "etr": "2026-12-12 15:40:00 MST"
+        },
+        {
+            "latitude": 34.949776769732665,
+            "longitude": -111.64200933490932,
+            "city": "Munds Park",
+            "boundary": "Sequoia Dr. and Pintail to Penguin Pl.",
+            "customers": 12,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-12 14:32:00 MST",
+            "etr": "2026-12-12 17:25:00 MST"
+        }
+    ]
+}
