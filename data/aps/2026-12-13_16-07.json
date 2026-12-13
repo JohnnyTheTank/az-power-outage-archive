@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-13 16:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 158
+    },
+    "outages": [
+        {
+            "latitude": 33.63960321718485,
+            "longitude": -112.02031071771214,
+            "city": "Phoenix",
+            "boundary": "Bell Rd. to Air Libre Ln. and 28th Pl. to 30th St.",
+            "customers": 158,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 08:56:00 MST",
+            "etr": "2026-12-13 12:30:00 MST"
+        }
+    ]
+}
