@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-13 08:07:44 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 7860
+    },
+    "outages": [
+        {
+            "latitude": 34.04908800000003,
+            "longitude": -118.34220599999999,
+            "city": "MID-WILSHIRE",
+            "customers": 2002,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2026-12-13 16:00:00 MST"
+        },
+        {
+            "latitude": 34.049037000000055,
+            "longitude": -118.34222599999998,
+            "city": "MID-WILSHIRE",
+            "customers": 3435,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2026-12-13 16:00:00 MST"
+        },
+        {
+            "latitude": 34.048238000000026,
+            "longitude": -118.33214499999997,
+            "city": "MID-CITY",
+            "customers": 1320,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-13 14:00:00 MST"
+        },
+        {
+            "latitude": 34.20145000000007,
+            "longitude": -118.59617499999996,
+            "city": "CANOGA PARK",
+            "customers": 1103,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-13 14:00:00 MST"
+        }
+    ]
+}
