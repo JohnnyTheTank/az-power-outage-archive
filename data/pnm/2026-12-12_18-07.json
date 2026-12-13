@@ -1,0 +1,45 @@
+{
+    "metadata": {
+        "provider": "PNM",
+        "scraped_at": "2026-12-12 18:07:24 MST",
+        "source": "PNM Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 12,
+        "total_customers": 687749
+    },
+    "outages": [
+        {
+            "latitude": 36.45588,
+            "longitude": -103.19147,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-12 17:03:00 MST",
+            "etr": "2026-12-12 20:15:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.68333,
+            "longitude": -105.9388,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is onsite working on repairs",
+            "start_time": "2026-12-12 15:55:00 MST",
+            "etr": "2026-12-12 19:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.05867,
+            "longitude": -106.58767,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-12 17:22:00 MST",
+            "etr": "2026-12-12 20:30:00 MST",
+            "incident_id": null
+        }
+    ]
+}
