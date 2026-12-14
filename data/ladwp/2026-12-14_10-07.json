@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-14 10:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 66
+    },
+    "outages": [
+        {
+            "latitude": 34.068112000000035,
+            "longitude": -118.24635999999998,
+            "city": "ECHO PARK",
+            "customers": 66,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2026-12-14 14:00:00 MST"
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 10:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 298
+    },
+    "outages": [
+        {
+            "latitude": 35.22378909098389,
+            "longitude": -111.61421954465827,
+            "city": "Flagstaff",
+            "boundary": "East Appalachian Ave to Linda Vista Dr and Rainer Loop to 4th St",
+            "customers": 21,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-13 23:48:00 MST",
+            "etr": "2026-12-14 04:15:00 MST"
+        },
+        {
+            "latitude": 32.67818882483197,
+            "longitude": -114.61574604930688,
+            "city": "Yuma",
+            "boundary": "Robin Ln to Hacienda Dr and Arizona Ave to Beverly Ln",
+            "customers": 11,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 01:00:00 MST",
+            "etr": "2026-12-14 05:00:00 MST"
+        },
+        {
+            "latitude": 34.70008432425047,
+            "longitude": -111.97980467992964,
+            "city": "Cottonwood",
+            "boundary": "Mustang Dr to Eastern Dr and Verde Dr to Oxbow Trl",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 01:58:00 MST",
+            "etr": "2026-12-14 05:20:00 MST"
+        },
+        {
+            "latitude": 33.56746366067205,
+            "longitude": -112.29063643413032,
+            "city": "Sun City",
+            "boundary": "Denham Dr. to Kelso Dr. and 109th Ave. to 107th Dr.",
+            "customers": 70,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-14 02:37:00 MST",
+            "etr": "2026-12-14 05:20:00 MST"
+        },
+        {
+            "latitude": 31.352901732100257,
+            "longitude": -109.55741704701482,
+            "city": "Douglas",
+            "boundary": "Oak Ave. to 15th St. and McKinley St. to Sulphur Springs St.",
+            "customers": 190,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2026-12-13 23:09:00 MST",
+            "etr": "2026-12-14 05:00:00 MST"
+        }
+    ]
+}
