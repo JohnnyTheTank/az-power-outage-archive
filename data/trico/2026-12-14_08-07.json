@@ -1,0 +1,59 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-14 08:07:04 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 4,
+        "total_customers": 58136
+    },
+    "outages": [
+        {
+            "latitude": 32.178246047589155,
+            "longitude": -111.05914079933952,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Tucson",
+            "start_time": "2026-12-14 07:50:19 MST",
+            "etr": null,
+            "incident_id": "390868"
+        },
+        {
+            "latitude": 32.17686223656927,
+            "longitude": -111.10943747210439,
+            "customers": 1,
+            "cause": "74 FIRE",
+            "comments": "Planned outage",
+            "boundary": "Bopp Rd",
+            "start_time": "2026-12-06 09:07:05 MST",
+            "etr": null,
+            "incident_id": "390785"
+        },
+        {
+            "latitude": 31.954076785210997,
+            "longitude": -110.77551571464498,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Corona de Tucson",
+            "start_time": "2026-12-11 08:13:09 MST",
+            "etr": null,
+            "incident_id": "390823"
+        },
+        {
+            "latitude": 32.08906135532441,
+            "longitude": -111.21796294159397,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Three Points",
+            "start_time": "2026-12-14 07:50:34 MST",
+            "etr": null,
+            "incident_id": "390867"
+        }
+    ]
+}

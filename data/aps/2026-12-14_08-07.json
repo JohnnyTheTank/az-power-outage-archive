@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 08:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 339
+    },
+    "outages": [
+        {
+            "latitude": 33.45191143833827,
+            "longitude": -112.04374732958853,
+            "city": "Douglas",
+            "boundary": "Oak Ave. to 15th St. and McKinley St. to Sulphur Springs St.",
+            "customers": 298,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 23:09:00 MST",
+            "etr": "2026-12-14 02:50:00 MST"
+        },
+        {
+            "latitude": 35.22378909098389,
+            "longitude": -111.61421954465827,
+            "city": "Flagstaff",
+            "boundary": "East Appalachian Ave to Linda Vista Dr and Rainer Loop to 4th St",
+            "customers": 21,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 23:48:00 MST",
+            "etr": "2026-12-14 03:10:00 MST"
+        },
+        {
+            "latitude": 31.35679817295989,
+            "longitude": -109.54241618608653,
+            "city": "Douglas",
+            "boundary": "23rd St to 21st St and Thompkins Ave to Division Ave",
+            "customers": 9,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 23:54:00 MST",
+            "etr": "2026-12-14 03:30:00 MST"
+        },
+        {
+            "latitude": 32.67818882483197,
+            "longitude": -114.61574604930688,
+            "city": "Yuma",
+            "boundary": "Robin Ln to Hacienda Dr and Arizona Ave to Beverly Ln",
+            "customers": 11,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 01:00:00 MST",
+            "etr": "2026-12-14 05:00:00 MST"
+        }
+    ]
+}
