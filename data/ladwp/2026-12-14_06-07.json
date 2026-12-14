@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-14 06:07:54 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 33
+    },
+    "outages": [
+        {
+            "latitude": 34.07272100000005,
+            "longitude": -118.21505299999995,
+            "city": "LINCOLN HEIGHTS",
+            "customers": 11,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-14 08:30:00 MST"
+        },
+        {
+            "latitude": 34.094496000000056,
+            "longitude": -118.22193699999997,
+            "city": "CYPRESS PARK",
+            "customers": 22,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-14 08:30:00 MST"
+        }
+    ]
+}
