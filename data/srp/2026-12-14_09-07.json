@@ -1,0 +1,104 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-14 09:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 9,
+        "customers_affected": 101
+    },
+    "outages": [
+        {
+            "latitude": 33.2513930636245,
+            "longitude": -111.54497606669099,
+            "boundary": "N SUBURBAN  AVE TO N COYOTE  RD AND E AIRPORT  DR TO E OCOTILLO  RD",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 07:15 MST",
+            "etr": "2026-12-14 13:00 MST"
+        },
+        {
+            "latitude": 33.3951219447791,
+            "longitude": -111.63817544559251,
+            "boundary": "S 88TH  ST TO S ELLSWORTH  RD AND E PUEBLO  AVE TO E SUPERSTITION  FWY",
+            "customers": 6,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 08:05 MST",
+            "etr": "2026-12-14 14:01 MST"
+        },
+        {
+            "latitude": 33.540745527232204,
+            "longitude": -112.113178521207,
+            "boundary": "N 27TH  AVE TO N 23RD  AVE AND W ORANGEWOOD  AVE TO W MARYLAND  AVE",
+            "customers": 42,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 08:06 MST",
+            "etr": "2026-12-14 15:04 MST"
+        },
+        {
+            "latitude": 33.405212566939,
+            "longitude": -111.5827428867385,
+            "boundary": "S MOUNTAIN  RD TO S DELAWARE  DR AND E BROADWAY  RD TO E PUEBLO  AVE",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 08:10 MST",
+            "etr": "2026-12-14 13:00 MST"
+        },
+        {
+            "latitude": 33.4068382415035,
+            "longitude": -112.305334146417,
+            "boundary": "S EL MIRAGE  RD TO S 111TH  AVE AND W LOWER BUCKEYE  RD TO W ROESER  RD",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 08:16 MST",
+            "etr": "2026-12-14 12:30 MST"
+        },
+        {
+            "latitude": 33.4247575831527,
+            "longitude": -111.609912443365,
+            "boundary": "N CRISMON  RD TO N 104TH  ST AND E ADOBE  RD TO E UNIVERSITY  DR",
+            "customers": 5,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 08:19 MST",
+            "etr": "2026-12-14 13:00 MST"
+        },
+        {
+            "latitude": 33.536025697576704,
+            "longitude": -112.095296514531,
+            "boundary": "N 19TH  AVE TO N 15TH  AVE AND W GLENDALE  AVE TO W MARYLAND  AVE",
+            "customers": 13,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-14 06:15 MST",
+            "etr": "2026-12-14 10:00 MST"
+        },
+        {
+            "latitude": 33.58203939179955,
+            "longitude": -112.16787935516601,
+            "boundary": "N 55TH  AVE TO N 47TH  AVE AND W CHOLLA  ST TO W MOUNTAIN VIEW  RD",
+            "customers": 17,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 08:24 MST",
+            "etr": "2026-12-14 10:21 MST"
+        },
+        {
+            "latitude": 33.39562310768735,
+            "longitude": -111.8370764137095,
+            "boundary": "S COUNTRY CLUB  DR TO S CENTER  ST AND W 8TH  AVE TO W SOUTHERN  AVE",
+            "customers": 6,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 08:53 MST",
+            "etr": "2026-12-14 11:00 MST"
+        }
+    ]
+}
