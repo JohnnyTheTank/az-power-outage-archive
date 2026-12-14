@@ -1,0 +1,48 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-14 12:07:54 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 17,
+        "total_customers": 45970
+    },
+    "outages": [
+        {
+            "latitude": 34.51400547568925,
+            "longitude": -109.38696283032962,
+            "customers": 1,
+            "cause": "MEMBER REQUESTED",
+            "comments": null,
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-14 07:50:20 MST",
+            "etr": null,
+            "incident_id": "536521"
+        },
+        {
+            "latitude": 33.84354321478746,
+            "longitude": -109.9610491790318,
+            "customers": 15,
+            "cause": "MAINTENANCE",
+            "comments": "We are aware of your outage. Our crews had to turn off the power to safely perform some maintenance work. They will restore power just as soon as is possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "3 - Reservation",
+            "start_time": "2026-12-14 11:28:29 MST",
+            "etr": null,
+            "incident_id": "536528"
+        },
+        {
+            "latitude": 34.15821298291408,
+            "longitude": -109.98330044862254,
+            "customers": 1,
+            "cause": "CONSTRUCTION",
+            "comments": "We are aware of your outage. Our crews had to turn off the power to safely perform some maintenance work. They will restore power just as soon as is possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "1 - Lakeside",
+            "start_time": "2026-12-14 11:28:03 MST",
+            "etr": null,
+            "incident_id": "536529"
+        }
+    ]
+}

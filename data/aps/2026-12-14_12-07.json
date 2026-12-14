@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 12:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 33
+    },
+    "outages": [
+        {
+            "latitude": 34.70008432425047,
+            "longitude": -111.97980467992964,
+            "city": "Cottonwood",
+            "boundary": "Mustang Dr to Eastern Dr and Verde Dr to Oxbow Trl",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 01:58:00 MST",
+            "etr": "2026-12-14 06:00:00 MST"
+        },
+        {
+            "latitude": 35.28264998607578,
+            "longitude": -111.51084071838092,
+            "city": "Flagstaff",
+            "boundary": "Mcgee Rd to Moon Beam Dr and Lunar Dr to Stardust Trail",
+            "customers": 22,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-14 03:42:00 MST",
+            "etr": "2026-12-14 07:00:00 MST"
+        },
+        {
+            "latitude": 34.340849718998534,
+            "longitude": -111.29190430638042,
+            "city": "Payson",
+            "boundary": "Buckskin Rd and Javalina Rd",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 03:41:00 MST",
+            "etr": "2026-12-14 07:00:00 MST"
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-14 12:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 55
+    },
+    "outages": [
+        {
+            "latitude": 33.4790603862605,
+            "longitude": -112.17362630294551,
+            "boundary": "N 55TH  AVE TO N 51ST  AVE AND W OSBORN  RD TO W ENCANTO  BLVD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 09:48 MST",
+            "etr": "2026-12-14 18:00 MST"
+        },
+        {
+            "latitude": 33.58236247452869,
+            "longitude": -112.1683327257555,
+            "boundary": "N 55TH  AVE TO N 47TH  AVE AND W CHOLLA  ST TO W MOUNTAIN VIEW  RD",
+            "customers": 7,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 08:24 MST",
+            "etr": "2026-12-14 13:42 MST"
+        },
+        {
+            "latitude": 33.536025697576704,
+            "longitude": -112.095296514531,
+            "boundary": "N 19TH  AVE TO N 15TH  AVE AND W GLENDALE  AVE TO W MARYLAND  AVE",
+            "customers": 13,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 06:15 MST",
+            "etr": "2026-12-14 13:00 MST"
+        },
+        {
+            "latitude": 33.4737129699534,
+            "longitude": -112.1693673417045,
+            "boundary": "N 55TH  AVE TO N 47TH  AVE AND W THOMAS  RD TO W MCDOWELL  RD",
+            "customers": 19,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 10:24 MST",
+            "etr": "2026-12-14 13:36 MST"
+        },
+        {
+            "latitude": 33.39774737383005,
+            "longitude": -111.56130185545399,
+            "boundary": "S DELAWARE  DR TO S SAN MARCOS  DR AND W 16TH  AVE TO W SOUTHERN  AVE",
+            "customers": 6,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 10:52 MST",
+            "etr": "2026-12-14 12:49 MST"
+        }
+    ]
+}
