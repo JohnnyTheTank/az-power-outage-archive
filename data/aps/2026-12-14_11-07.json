@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 11:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 218
+    },
+    "outages": [
+        {
+            "latitude": 34.70008432425047,
+            "longitude": -111.97980467992964,
+            "city": "Cottonwood",
+            "boundary": "Mustang Dr to Eastern Dr and Verde Dr to Oxbow Trl",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 01:58:00 MST",
+            "etr": "2026-12-14 05:20:00 MST"
+        },
+        {
+            "latitude": 31.352901732100257,
+            "longitude": -109.55741704701482,
+            "city": "Douglas",
+            "boundary": "Oak Ave. to 15th St. and McKinley St. to Sulphur Springs St.",
+            "customers": 190,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2026-12-13 23:09:00 MST",
+            "etr": "2026-12-14 05:30:00 MST"
+        },
+        {
+            "latitude": 35.28264998607578,
+            "longitude": -111.51084071838092,
+            "city": "Flagstaff",
+            "boundary": "Mcgee Rd to Moon Beam Dr and Lunar Dr to Stardust Trail",
+            "customers": 22,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-14 03:42:00 MST",
+            "etr": "2026-12-14 07:00:00 MST"
+        }
+    ]
+}
