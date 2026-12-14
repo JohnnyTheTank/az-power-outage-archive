@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 07:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 324
+    },
+    "outages": [
+        {
+            "latitude": 33.45191143833827,
+            "longitude": -112.04374732958853,
+            "city": "Douglas",
+            "boundary": "Oak Ave. to 15th St. and McKinley St. to Sulphur Springs St.",
+            "customers": 298,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 23:09:00 MST",
+            "etr": "2026-12-14 02:50:00 MST"
+        },
+        {
+            "latitude": 33.554237830179815,
+            "longitude": -111.90848784544335,
+            "city": "Scottsdale",
+            "boundary": "Via Marina and Via Palma to Via Sierra",
+            "customers": 5,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 22:13:00 MST",
+            "etr": "2026-12-14 01:00:00 MST"
+        },
+        {
+            "latitude": 35.22378909098389,
+            "longitude": -111.61421954465827,
+            "city": "Flagstaff",
+            "boundary": "East Appalachian Ave to Linda Vista Dr and Rainer Loop to 4th St",
+            "customers": 21,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-13 23:48:00 MST",
+            "etr": "2026-12-14 03:10:00 MST"
+        }
+    ]
+}
