@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-14 16:07:27 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 37
+    },
+    "outages": [
+        {
+            "latitude": 33.4790603862605,
+            "longitude": -112.17362630294551,
+            "boundary": "N 55TH  AVE TO N 51ST  AVE AND W OSBORN  RD TO W ENCANTO  BLVD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-14 09:48 MST",
+            "etr": "2026-12-14 18:00 MST"
+        },
+        {
+            "latitude": 33.4214006657019,
+            "longitude": -111.999071033183,
+            "boundary": "S 36TH  ST TO S 40TH  ST AND E SKY HARBOR  BLVD TO E ELWOOD  ST",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 12:41 MST",
+            "etr": "2026-12-14 19:00 MST"
+        },
+        {
+            "latitude": 33.5146919001519,
+            "longitude": -112.1842189164515,
+            "boundary": "N 63RD  AVE TO N 55TH  AVE AND W BETHANY HOME  RD TO W CAMELBACK  RD",
+            "customers": 13,
+            "cause": "Other outage cause",
+            "comments": "Electrical equipment has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 15:50 MST",
+            "etr": "2026-12-14 17:50 MST"
+        },
+        {
+            "latitude": 33.536025697576704,
+            "longitude": -112.095296514531,
+            "boundary": "N 19TH  AVE TO N 15TH  AVE AND W GLENDALE  AVE TO W MARYLAND  AVE",
+            "customers": 13,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 06:15 MST",
+            "etr": "2026-12-14 17:18 MST"
+        }
+    ]
+}
