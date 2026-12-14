@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 00:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 10
+    },
+    "outages": [
+        {
+            "latitude": 33.64726597522985,
+            "longitude": -112.21134018926703,
+            "city": "Glendale",
+            "boundary": "Union Hills Dr. to Grovers Ave. and 75th Ave. to 67th Dr.",
+            "customers": 5,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-13 13:07:00 MST",
+            "etr": "2026-12-13 18:15:00 MST"
+        },
+        {
+            "latitude": 33.54772430894921,
+            "longitude": -112.04369552194947,
+            "city": "Phoenix",
+            "boundary": "Belmont Ave. to Kaler Dr. and 18th St. to 18th Pl.",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-13 14:24:00 MST",
+            "etr": "2026-12-13 20:00:00 MST"
+        }
+    ]
+}
