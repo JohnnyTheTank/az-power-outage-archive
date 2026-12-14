@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-13 21:07:49 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 97
+    },
+    "outages": [
+        {
+            "latitude": 33.58051278589371,
+            "longitude": -111.8513528733493,
+            "city": "Scottsdale",
+            "boundary": "Cochise Ave. to 107th St. and Via Linda to 108th St.",
+            "customers": 17,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-13 13:04:00 MST",
+            "etr": "2026-12-13 16:00:00 MST"
+        },
+        {
+            "latitude": 33.64726597522985,
+            "longitude": -112.21134018926703,
+            "city": "Glendale",
+            "boundary": "Union Hills Dr. to Grovers Ave. and 75th Ave. to 67th Dr.",
+            "customers": 80,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-13 13:07:00 MST",
+            "etr": "2026-12-13 16:00:00 MST"
+        }
+    ]
+}
