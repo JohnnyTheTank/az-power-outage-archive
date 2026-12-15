@@ -1,0 +1,38 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-15 15:07:24 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 11
+    },
+    "outages": [
+        {
+            "incident_id": 21849,
+            "latitude": 32.25412298722355,
+            "longitude": -109.88406275412686,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-15 14:38:52 MST",
+            "etr": "2026-12-15 17:38:52 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21844,
+            "latitude": 31.965576150770083,
+            "longitude": -110.29115942127235,
+            "city": "Benson",
+            "customers": 10,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-15 09:14:15 MST",
+            "etr": "2026-12-15 12:14:15 MST",
+            "restored_time": null
+        }
+    ]
+}
