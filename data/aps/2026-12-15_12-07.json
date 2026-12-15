@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-15 12:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 278
+    },
+    "outages": [
+        {
+            "latitude": 33.597287314081164,
+            "longitude": -112.29028332974833,
+            "city": "Sun City",
+            "boundary": "Cherry Hills Dr to Saint Andrews Dr and 107th Ave",
+            "customers": 9,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-15 00:37:00 MST",
+            "etr": "2026-12-15 06:30:00 MST"
+        },
+        {
+            "latitude": 31.35740621415702,
+            "longitude": -109.57054610186034,
+            "city": "Pirtleville",
+            "boundary": "Pirtle Ave and Camino Peral to Roosevelt St",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-15 00:58:00 MST",
+            "etr": "2026-12-15 06:00:00 MST"
+        },
+        {
+            "latitude": 32.483884132815106,
+            "longitude": -114.76736421859356,
+            "city": "San Luis",
+            "boundary": "Monreal Ln to San Francisco St and 6th Ave to 8th Ave",
+            "customers": 256,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-15 01:52:00 MST",
+            "etr": "2026-12-15 05:30:00 MST"
+        },
+        {
+            "latitude": 33.57742117772836,
+            "longitude": -112.00595700491112,
+            "city": "Phoenix",
+            "boundary": "Onyx Ave to Turquoise Ave and 35th Ave35th Pl",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-15 02:05:00 MST",
+            "etr": "2026-12-15 08:00:00 MST"
+        }
+    ]
+}
