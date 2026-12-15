@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 19:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 6
+    },
+    "outages": [
+        {
+            "latitude": 33.37833295321166,
+            "longitude": -112.07607113177588,
+            "city": "Buckeye",
+            "boundary": "2nd Ave West and W Baseline Rd",
+            "customers": 6,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-14 11:36:00 MST",
+            "etr": "2026-12-14 14:30:00 MST"
+        }
+    ]
+}

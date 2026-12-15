@@ -1,0 +1,75 @@
+{
+    "metadata": {
+        "provider": "PNM",
+        "scraped_at": "2026-12-14 19:07:54 MST",
+        "source": "PNM Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 38,
+        "total_customers": 687751
+    },
+    "outages": [
+        {
+            "latitude": 35.09494,
+            "longitude": -106.62456,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-14 17:32:00 MST",
+            "etr": "2026-12-14 20:45:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.50978,
+            "longitude": -106.3181,
+            "customers": 18,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-14 12:03:00 MST",
+            "etr": "2026-12-14 19:15:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.51032,
+            "longitude": -106.31863,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew assigned for repairs",
+            "start_time": "2026-12-14 17:22:00 MST",
+            "etr": "2026-12-14 20:30:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.5447,
+            "longitude": -105.90897,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-14 15:52:00 MST",
+            "etr": "2026-12-14 20:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 33.07936,
+            "longitude": -106.00821,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Outage is pending crew assignment",
+            "start_time": "2026-12-14 18:56:00 MST",
+            "etr": "2026-12-14 22:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 33.06919,
+            "longitude": -106.01067,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is onsite working on repairs",
+            "start_time": "2026-12-14 17:36:00 MST",
+            "etr": "2026-12-14 20:45:00 MST",
+            "incident_id": null
+        }
+    ]
+}
