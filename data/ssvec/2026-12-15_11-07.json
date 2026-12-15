@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-15 11:07:24 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 35
+    },
+    "outages": [
+        {
+            "incident_id": 21848,
+            "latitude": 32.25385158524011,
+            "longitude": -109.88326291514319,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-15 10:54:05 MST",
+            "etr": "2026-12-15 13:54:05 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21846,
+            "latitude": 31.467133527662405,
+            "longitude": -109.6811896123887,
+            "city": "Elfrida",
+            "customers": 20,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-15 09:25:11 MST",
+            "etr": "2026-12-15 12:25:11 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21847,
+            "latitude": 31.55326800921289,
+            "longitude": -110.30436745174244,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-15 09:53:55 MST",
+            "etr": "2026-12-15 12:53:55 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21842,
+            "latitude": 31.43080703449224,
+            "longitude": -110.2327856639806,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-15 09:11:08 MST",
+            "etr": "2026-12-15 12:11:08 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21844,
+            "latitude": 31.965576150770083,
+            "longitude": -110.29115942127235,
+            "city": "Benson",
+            "customers": 12,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-15 09:14:15 MST",
+            "etr": "2026-12-15 12:14:15 MST",
+            "restored_time": null
+        }
+    ]
+}
