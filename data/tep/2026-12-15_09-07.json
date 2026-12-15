@@ -1,0 +1,78 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-15 09:07:24 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 42,
+        "map_last_refreshed": "Dec 15, 9:05 AM"
+    },
+    "outages": [
+        {
+            "latitude": 32.25436651663328,
+            "longitude": -110.98425591119,
+            "boundary": {
+                "coordLatSW": "32.2541681350163",
+                "coordLngSW": "-110.98445028319",
+                "coordLatNE": "32.254572846248202",
+                "coordLngNE": "-110.98404192845999",
+                "coordLatCenter": "32.25437",
+                "coordLngCenter": "-110.984245"
+            },
+            "customers": 6,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-12-15 09:00 MST",
+            "etr": "2026-12-15 11:01 MST",
+            "event": "Planned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-15 09:02 MST"
+        },
+        {
+            "latitude": 32.17360675666231,
+            "longitude": -110.97381311015103,
+            "boundary": {
+                "coordLatSW": "32.173332408453597",
+                "coordLngSW": "-110.97535402831801",
+                "coordLatNE": "32.174018065086699",
+                "coordLngNE": "-110.97245810033499",
+                "coordLatCenter": "32.173676",
+                "coordLngCenter": "-110.97391"
+            },
+            "customers": 36,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-12-15 08:57 MST",
+            "etr": "2026-12-15 10:58 MST",
+            "event": "Planned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-15 09:01 MST"
+        },
+        {
+            "latitude": 32.32299718403167,
+            "longitude": -110.89081380492469,
+            "boundary": {
+                "coordLatSW": "32.322997184031671",
+                "coordLngSW": "-110.89081380492469",
+                "coordLatNE": "32.322997184031671",
+                "coordLngNE": "-110.89081380492469",
+                "coordLatCenter": "32.322998",
+                "coordLngCenter": "-110.890816"
+            },
+            "customers": 0,
+            "cause": "Equipment Repair - Replacement",
+            "comments": null,
+            "start_time": "2026-12-14 09:37 MST",
+            "etr": "2026-12-14 10:34 MST",
+            "event": "Restored",
+            "division": "TEP",
+            "customers_restored": 135,
+            "last_update": "2026-12-14 12:11 MST"
+        }
+    ]
+}
