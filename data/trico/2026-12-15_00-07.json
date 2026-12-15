@@ -1,0 +1,48 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-15 00:07:24 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 3,
+        "total_customers": 58135
+    },
+    "outages": [
+        {
+            "latitude": 32.32982820098913,
+            "longitude": -111.29990726182275,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Avra Valley South",
+            "start_time": "2026-12-14 10:52:27 MST",
+            "etr": null,
+            "incident_id": "390870"
+        },
+        {
+            "latitude": 32.17686223656927,
+            "longitude": -111.10943747210439,
+            "customers": 1,
+            "cause": "74 FIRE",
+            "comments": "Planned outage",
+            "boundary": "Bopp Rd",
+            "start_time": "2026-12-06 09:07:05 MST",
+            "etr": null,
+            "incident_id": "390785"
+        },
+        {
+            "latitude": 31.954076785210997,
+            "longitude": -110.77551571464498,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Corona de Tucson",
+            "start_time": "2026-12-11 08:13:09 MST",
+            "etr": null,
+            "incident_id": "390823"
+        }
+    ]
+}
