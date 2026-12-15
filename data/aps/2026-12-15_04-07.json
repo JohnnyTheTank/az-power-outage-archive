@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-15 04:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 13
+    },
+    "outages": [
+        {
+            "latitude": 33.601409404658575,
+            "longitude": -111.8984274589646,
+            "city": "Scottsdale",
+            "boundary": "Sahuaro Dr to Charter Oak Dr and 84th St to 85th St",
+            "customers": 13,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-14 17:53:00 MST",
+            "etr": "2026-12-14 22:00:00 MST"
+        }
+    ]
+}
