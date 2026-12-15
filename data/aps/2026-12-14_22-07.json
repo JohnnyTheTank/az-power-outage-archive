@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 22:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 6
+    },
+    "outages": [
+        {
+            "latitude": 33.37971379973438,
+            "longitude": -112.58488507438713,
+            "city": "Buckeye",
+            "boundary": "2nd Ave West and W Baseline Rd",
+            "customers": 6,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-14 11:36:00 MST",
+            "etr": "2026-12-14 16:00:00 MST"
+        }
+    ]
+}
