@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-15 14:07:04 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 2035
+    },
+    "outages": [
+        {
+            "latitude": 33.96867100000003,
+            "longitude": -118.28310499999998,
+            "city": "VERMONT KNOLLS",
+            "customers": 2035,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": null
+        }
+    ]
+}
