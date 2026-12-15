@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 23:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 16
+    },
+    "outages": [
+        {
+            "latitude": 33.37971379973438,
+            "longitude": -112.58488507438713,
+            "city": "Buckeye",
+            "boundary": "2nd Ave West and W Baseline Rd",
+            "customers": 6,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-14 11:36:00 MST",
+            "etr": "2026-12-14 17:30:00 MST"
+        },
+        {
+            "latitude": 33.597679944348506,
+            "longitude": -112.30369004037344,
+            "city": "Youngtown",
+            "boundary": "Arizona Ave to Connecticut Ave and 112th Dr to 111th Ave",
+            "customers": 10,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 16:02:00 MST",
+            "etr": "2026-12-14 18:00:00 MST"
+        }
+    ]
+}
