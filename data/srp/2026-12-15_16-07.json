@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-15 16:07:57 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 15
+    },
+    "outages": [
+        {
+            "latitude": 33.423341556444754,
+            "longitude": -111.70774827919851,
+            "boundary": "N 56TH  ST TO N RECKER  RD AND E ADOBE  RD TO E MAIN  ST",
+            "customers": 7,
+            "cause": "Downed power lines",
+            "comments": "Power lines are down in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-15 14:17 MST",
+            "etr": "2026-12-15 20:00 MST"
+        },
+        {
+            "latitude": 33.4788392374343,
+            "longitude": -112.21793995437801,
+            "boundary": "N 79TH  LN TO N 71ST  AVE AND W OSBORN  RD TO W ENCANTO  BLVD",
+            "customers": 8,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-15 04:10 MST",
+            "etr": "2026-12-15 19:30 MST"
+        }
+    ]
+}
