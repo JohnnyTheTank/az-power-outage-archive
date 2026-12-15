@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-15 08:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 16
+    },
+    "outages": [
+        {
+            "latitude": 33.597287314081164,
+            "longitude": -112.29028332974833,
+            "city": "Sun City",
+            "boundary": "Cherry Hills Dr to Saint Andrews Dr and 107th Ave",
+            "customers": 9,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-15 00:37:00 MST",
+            "etr": "2026-12-15 02:35:00 MST"
+        },
+        {
+            "latitude": 33.40547210122349,
+            "longitude": -110.84743544699727,
+            "city": "Miami",
+            "boundary": "Grover Canyon Rd.",
+            "customers": 7,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-15 00:59:00 MST",
+            "etr": "2026-12-15 05:00:00 MST"
+        }
+    ]
+}

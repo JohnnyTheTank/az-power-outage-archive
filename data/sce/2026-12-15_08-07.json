@@ -1,0 +1,122 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-15 08:07:11 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 9,
+        "customers_affected": 397
+    },
+    "outages": [
+        {
+            "latitude": 34.042770060323704,
+            "longitude": -118.57099193538136,
+            "city": "Unincorporated Area",
+            "boundary": "Los Angeles County",
+            "customers": 3,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-15 02:09:05 MST",
+            "etr": "2026-12-15 09:30:00 MST",
+            "incident_id": "137095309"
+        },
+        {
+            "latitude": 34.15637743361775,
+            "longitude": -117.97721619198751,
+            "city": "BRADBURY",
+            "boundary": "Los Angeles County",
+            "customers": 133,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-15 01:26:27 MST",
+            "etr": "2026-12-15 10:00:00 MST",
+            "incident_id": "137095253"
+        },
+        {
+            "latitude": 33.75536333604319,
+            "longitude": -117.86238196027385,
+            "city": "SANTA ANA",
+            "boundary": "Orange County",
+            "customers": 26,
+            "cause": "Upgrading Equipment",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-14 22:00:00 MST",
+            "etr": "2026-12-15 09:30:00 MST",
+            "incident_id": "136987666"
+        },
+        {
+            "latitude": 33.792973105146885,
+            "longitude": -116.49698897458134,
+            "city": "PALM SPRINGS",
+            "boundary": "Riverside County",
+            "customers": 6,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-15 06:32:00 MST",
+            "etr": "2026-12-15 14:00:00 MST",
+            "incident_id": "137097173"
+        },
+        {
+            "latitude": 34.42740732080008,
+            "longitude": -119.2925690898185,
+            "city": "MIRA MONTE",
+            "boundary": "Ventura County",
+            "customers": 4,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-14 21:00:00 MST",
+            "etr": "2026-12-15 11:00:00 MST",
+            "incident_id": "137039061"
+        },
+        {
+            "latitude": 33.98825718984989,
+            "longitude": -118.19393574871637,
+            "city": "MAYWOOD",
+            "boundary": "Los Angeles County",
+            "customers": 5,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-14 23:29:49 MST",
+            "etr": null,
+            "incident_id": "137094927"
+        },
+        {
+            "latitude": 33.607158181448995,
+            "longitude": -117.64582444704587,
+            "city": "MISSION VIEJO",
+            "boundary": "Orange County",
+            "customers": 21,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-15 06:42:00 MST",
+            "etr": "2026-12-15 13:30:00 MST",
+            "incident_id": "137097177"
+        },
+        {
+            "latitude": 34.428277427524854,
+            "longitude": -119.29361375503544,
+            "city": "MIRA MONTE",
+            "boundary": "Ventura County",
+            "customers": 8,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-14 21:00:00 MST",
+            "etr": "2026-12-15 11:00:00 MST",
+            "incident_id": "137039057"
+        },
+        {
+            "latitude": 34.154535348772235,
+            "longitude": -118.6374135462539,
+            "city": "CALABASAS",
+            "boundary": "Los Angeles County",
+            "customers": 191,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-15 06:30:00 MST",
+            "etr": "2026-12-15 17:00:00 MST",
+            "incident_id": "136863812"
+        }
+    ]
+}
