@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-15 01:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 87
+    },
+    "outages": [
+        {
+            "latitude": 33.618848663329885,
+            "longitude": -112.11734450418587,
+            "city": "Phoenix",
+            "boundary": "Country Gables Dr to Acoma Dr and Black Canyon Hwy",
+            "customers": 62,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-14 17:43:00 MST",
+            "etr": "2026-12-14 18:45:00 MST"
+        },
+        {
+            "latitude": 33.601409404658575,
+            "longitude": -111.8984274589646,
+            "city": "Scottsdale",
+            "boundary": "Sahuaro Dr to Charter Oak Dr and 84th St to 85th St",
+            "customers": 25,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-14 17:53:00 MST",
+            "etr": "2026-12-14 20:50:00 MST"
+        }
+    ]
+}
