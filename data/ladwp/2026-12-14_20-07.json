@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-14 20:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 53
+    },
+    "outages": [
+        {
+            "latitude": 34.25732900000002,
+            "longitude": -118.59370399999995,
+            "city": "CHATSWORTH",
+            "customers": 19,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-14 22:00:00 MST"
+        },
+        {
+            "latitude": 33.94608800000003,
+            "longitude": -118.27004,
+            "city": "BROADWAY-MANCHESTER",
+            "customers": 34,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-14 22:30:00 MST"
+        }
+    ]
+}
