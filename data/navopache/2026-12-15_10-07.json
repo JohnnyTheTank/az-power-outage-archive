@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-15 10:07:04 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 10,
+        "total_customers": 45973
+    },
+    "outages": [
+        {
+            "latitude": 34.279061485818765,
+            "longitude": -109.74697166364349,
+            "customers": 9,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-15 09:30:28 MST",
+            "etr": null,
+            "incident_id": "536545"
+        },
+        {
+            "latitude": 34.21255645945725,
+            "longitude": -110.01744541257668,
+            "customers": 1,
+            "cause": "MEMBER REQUESTED",
+            "comments": null,
+            "boundary": "1 - Lakeside",
+            "start_time": "2026-12-15 08:46:58 MST",
+            "etr": null,
+            "incident_id": "536537"
+        }
+    ]
+}
