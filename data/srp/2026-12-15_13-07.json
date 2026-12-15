@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-15 13:07:44 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 32
+    },
+    "outages": [
+        {
+            "latitude": 33.39276328365035,
+            "longitude": -111.53904592063799,
+            "boundary": "S IDAHO  RD TO S TOMAHAWK  RD AND E HONDO  AVE TO E SUPERSTITION  FWY",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-15 08:34 MST",
+            "etr": "2026-12-15 14:00 MST"
+        },
+        {
+            "latitude": 33.4785651076815,
+            "longitude": -112.218216893153,
+            "boundary": "N 75TH  AVE TO N 71ST  AVE AND W OSBORN  RD TO W ENCANTO  BLVD",
+            "customers": 2,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-15 04:10 MST",
+            "etr": "2026-12-15 13:50 MST"
+        },
+        {
+            "latitude": 33.4271835870441,
+            "longitude": -112.222396607503,
+            "boundary": "S 79TH  AVE TO S 71ST  AVE AND W DURANGO  ST TO W LOWER BUCKEYE  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-15 08:38 MST",
+            "etr": "2026-12-15 16:36 MST"
+        },
+        {
+            "latitude": 33.4634773320347,
+            "longitude": -111.977848446631,
+            "boundary": "N HOHOKAM  EXPY TO N 52ND  ST AND E OAK  ST TO E ROOSEVELT  ST",
+            "customers": 27,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-15 08:28 MST",
+            "etr": "2026-12-15 13:30 MST"
+        }
+    ]
+}
