@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-14 17:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 47
+    },
+    "outages": [
+        {
+            "latitude": 33.4214006657019,
+            "longitude": -111.999071033183,
+            "boundary": "S 36TH  ST TO S 40TH  ST AND E SKY HARBOR  BLVD TO E ELWOOD  ST",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-14 12:41 MST",
+            "etr": "2026-12-14 19:00 MST"
+        },
+        {
+            "latitude": 33.460857231022004,
+            "longitude": -111.7020690177755,
+            "boundary": "N 56TH  ST TO N 64TH  ST AND E MCDOWELL  RD TO E MCKELLIPS  RD",
+            "customers": 20,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-14 16:23 MST",
+            "etr": "2026-12-14 18:23 MST"
+        },
+        {
+            "latitude": 33.2995112118509,
+            "longitude": -111.9412608723905,
+            "boundary": "S KYRENE  RD TO N RURAL  RD AND W CHANDLER  BLVD TO W SANTAN  FWY",
+            "customers": 26,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-14 16:50 MST",
+            "etr": "2026-12-14 18:48 MST"
+        }
+    ]
+}

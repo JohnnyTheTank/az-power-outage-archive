@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-14 17:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 26
+    },
+    "outages": [
+        {
+            "latitude": 33.606626293726016,
+            "longitude": -111.87580518875788,
+            "city": "Scottsdale",
+            "boundary": "Sutton Dr to Sweetwater Ave and 94th St to 95th Way",
+            "customers": 26,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-14 10:00:00 MST",
+            "etr": "2026-12-14 13:00:00 MST"
+        }
+    ]
+}
