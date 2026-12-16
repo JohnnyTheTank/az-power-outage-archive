@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-16 02:07:44 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 2
+    },
+    "outages": [
+        {
+            "latitude": 33.44691203894806,
+            "longitude": -111.631031303808,
+            "boundary": "N ELLSWORTH  RD TO N 96TH  ST AND E MCKELLIPS  RD TO E MCLELLAN  RD",
+            "customers": 2,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-16 01:08 MST",
+            "etr": "2026-12-16 05:56 MST"
+        }
+    ]
+}
