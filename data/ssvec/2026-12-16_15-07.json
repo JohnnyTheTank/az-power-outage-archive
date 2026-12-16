@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-16 15:07:46 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 9
+    },
+    "outages": [
+        {
+            "incident_id": 21861,
+            "latitude": 31.559366592763837,
+            "longitude": -110.24329043557726,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-16 14:25:36 MST",
+            "etr": "2026-12-16 17:25:36 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21858,
+            "latitude": 31.616198994146647,
+            "longitude": -110.73634783973216,
+            "city": "Sierra Vista",
+            "customers": 6,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-16 11:21:29 MST",
+            "etr": "2026-12-16 14:21:29 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21856,
+            "latitude": 32.267808218027135,
+            "longitude": -109.8344409710647,
+            "city": "Willcox",
+            "customers": 2,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-16 10:38:14 MST",
+            "etr": "2026-12-16 13:38:14 MST",
+            "restored_time": null
+        }
+    ]
+}
