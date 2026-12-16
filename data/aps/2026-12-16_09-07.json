@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-16 09:07:44 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 3789
+    },
+    "outages": [
+        {
+            "latitude": 33.83830495699755,
+            "longitude": -111.95122338857331,
+            "city": "Cave Creek",
+            "boundary": "Highland Rd. to Grapevine Rd. and 50th St. to Spur Cross Rd.",
+            "customers": 107,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-16 00:49:00 MST",
+            "etr": "2026-12-16 03:40:00 MST"
+        },
+        {
+            "latitude": 33.28818400033544,
+            "longitude": -111.12055600013079,
+            "city": "Parker",
+            "boundary": "Planet Ranch",
+            "customers": 7,
+            "cause": "A Neighboring Utility",
+            "comments": "An adjoining utility that serves our customers has experienced an interruption in service. We are working closely with them to restore power to your area.",
+            "start_time": "2026-12-16 01:14:00 MST",
+            "etr": "2026-12-16 04:15:00 MST"
+        },
+        {
+            "latitude": 34.78605599994056,
+            "longitude": -111.76204800023898,
+            "city": "Sedona",
+            "boundary": "Red Butte Drive to Avenida De Piedras and Oak Creek Drive to Concho Drive",
+            "customers": 3675,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-16 01:39:00 MST",
+            "etr": "2026-12-16 04:40:00 MST"
+        }
+    ]
+}
