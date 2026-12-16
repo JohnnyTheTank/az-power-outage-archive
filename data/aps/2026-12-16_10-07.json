@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-16 10:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 1238
+    },
+    "outages": [
+        {
+            "latitude": 34.78605599994056,
+            "longitude": -111.76204800023898,
+            "city": "Sedona",
+            "boundary": "Red Butte Drive to Avenida De Piedras and Oak Creek Drive to Concho Drive",
+            "customers": 1224,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-16 01:39:00 MST",
+            "etr": "2026-12-16 04:40:00 MST"
+        },
+        {
+            "latitude": 33.56974616465682,
+            "longitude": -112.2808062346549,
+            "city": "Sun City",
+            "boundary": "Mountain View Rd and 103rd Ave",
+            "customers": 14,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-16 02:32:00 MST",
+            "etr": "2026-12-16 03:45:00 MST"
+        }
+    ]
+}
