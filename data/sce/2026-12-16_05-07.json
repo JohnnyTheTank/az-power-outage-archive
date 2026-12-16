@@ -1,0 +1,182 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-16 05:07:11 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 14,
+        "customers_affected": 880
+    },
+    "outages": [
+        {
+            "latitude": 35.711751528462045,
+            "longitude": -118.471128140454,
+            "city": "WOFFORD HEIGHTS",
+            "boundary": "Kern County",
+            "customers": 9,
+            "cause": "Fire",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-15 23:52:18 MST",
+            "etr": "2026-12-16 08:00:00 MST",
+            "incident_id": "137100981"
+        },
+        {
+            "latitude": 34.16040566210992,
+            "longitude": -119.1673056000142,
+            "city": "OXNARD",
+            "boundary": "Ventura County",
+            "customers": 34,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-15 17:44:15 MST",
+            "etr": "2026-12-16 06:00:00 MST",
+            "incident_id": "137100104"
+        },
+        {
+            "latitude": 33.631720632425335,
+            "longitude": -117.57772046142776,
+            "city": "COTO DE CAZA",
+            "boundary": "Orange County",
+            "customers": 162,
+            "cause": "Analyzing Problem",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-16 04:31:36 MST",
+            "etr": "2026-12-16 05:31:36 MST",
+            "incident_id": "137103092"
+        },
+        {
+            "latitude": 34.43331906870596,
+            "longitude": -119.86394359258293,
+            "city": "GOLETA",
+            "boundary": "Santa Barbara County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have notified our repair crews",
+            "start_time": "2026-12-15 08:30:00 MST",
+            "etr": "2026-12-18 14:00:00 MST",
+            "incident_id": "137081513"
+        },
+        {
+            "latitude": 34.28576943509823,
+            "longitude": -119.15399539540009,
+            "city": "SAN BUENAVENTURA (VENTURA)",
+            "boundary": "Ventura County",
+            "customers": 395,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-15 22:06:05 MST",
+            "etr": "2026-12-16 06:00:00 MST",
+            "incident_id": "137051024"
+        },
+        {
+            "latitude": 34.182333973320205,
+            "longitude": -118.17950113184426,
+            "city": "LA CANADA FLINTRIDGE",
+            "boundary": "Los Angeles County",
+            "customers": 60,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-15 18:30:00 MST",
+            "etr": "2026-12-16 09:00:00 MST",
+            "incident_id": "137051035"
+        },
+        {
+            "latitude": 34.562461607501525,
+            "longitude": -117.45144854354679,
+            "city": "Unincorporated Area",
+            "boundary": "San Bernardino County",
+            "customers": 23,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have completed this repair",
+            "start_time": "2026-12-15 22:00:00 MST",
+            "etr": "2026-12-16 06:00:00 MST",
+            "incident_id": "137049801"
+        },
+        {
+            "latitude": 36.104058174798524,
+            "longitude": -119.07250820177964,
+            "city": "Unincorporated Area",
+            "boundary": "Tulare County",
+            "customers": 5,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-16 01:10:03 MST",
+            "etr": "2026-12-16 06:30:00 MST",
+            "incident_id": "137101073"
+        },
+        {
+            "latitude": 37.48579468810869,
+            "longitude": -118.33884972635897,
+            "city": "Unincorporated Area",
+            "boundary": "Mono County",
+            "customers": 103,
+            "cause": "Analyzing Problem",
+            "comments": "We are looking into the cause of the problem",
+            "start_time": "2026-12-16 00:03:56 MST",
+            "etr": null,
+            "incident_id": "137100983"
+        },
+        {
+            "latitude": 34.06951877009728,
+            "longitude": -117.55800660822594,
+            "city": "ONTARIO",
+            "boundary": "San Bernardino County",
+            "customers": 0,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-15 23:00:00 MST",
+            "etr": "2026-12-16 07:00:00 MST",
+            "incident_id": "137059612"
+        },
+        {
+            "latitude": 34.28622562677577,
+            "longitude": -119.15534305248089,
+            "city": "SAN BUENAVENTURA (VENTURA)",
+            "boundary": "Ventura County",
+            "customers": 29,
+            "cause": "Cable Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-15 22:00:00 MST",
+            "etr": "2026-12-16 06:00:00 MST",
+            "incident_id": "137051016"
+        },
+        {
+            "latitude": 33.89304830308134,
+            "longitude": -118.11994905203544,
+            "city": "BELLFLOWER",
+            "boundary": "Los Angeles County",
+            "customers": 19,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-15 16:02:17 MST",
+            "etr": "2026-12-16 06:00:00 MST",
+            "incident_id": "137099479"
+        },
+        {
+            "latitude": 34.016494984121984,
+            "longitude": -117.86637982351263,
+            "city": "WALNUT",
+            "boundary": "Los Angeles County",
+            "customers": 31,
+            "cause": "Analyzing Problem",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-15 18:27:14 MST",
+            "etr": "2026-12-16 12:30:00 MST",
+            "incident_id": "137100237"
+        },
+        {
+            "latitude": 34.05045576261492,
+            "longitude": -117.90695347030002,
+            "city": "WEST COVINA",
+            "boundary": "Los Angeles County",
+            "customers": 9,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-15 22:00:00 MST",
+            "etr": "2026-12-16 05:00:00 MST",
+            "incident_id": "137047451"
+        }
+    ]
+}
