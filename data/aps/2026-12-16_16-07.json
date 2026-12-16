@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-16 16:07:44 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 199
+    },
+    "outages": [
+        {
+            "latitude": 33.49122606676949,
+            "longitude": -112.72006893206346,
+            "city": "Buckeye",
+            "boundary": "Amelia Ave to Arroyo Crossing Dr and Johnson Rd to 306th Ln",
+            "customers": 199,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-16 07:18:00 MST",
+            "etr": "2026-12-16 12:00:00 MST"
+        }
+    ]
+}
