@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-15 20:07:44 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 15
+    },
+    "outages": [
+        {
+            "latitude": 33.622794921035315,
+            "longitude": -112.33206418741177,
+            "city": "El Mirage",
+            "boundary": "NW Grand Ave.",
+            "customers": 15,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-15 10:19:00 MST",
+            "etr": "2026-12-15 13:45:00 MST"
+        }
+    ]
+}
