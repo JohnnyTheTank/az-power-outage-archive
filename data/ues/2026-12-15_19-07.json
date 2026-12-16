@@ -1,0 +1,57 @@
+{
+    "metadata": {
+        "provider": "UES",
+        "scraped_at": "2026-12-15 19:07:11 MST",
+        "source": "UniSource Electric Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 106,
+        "map_last_refreshed": "Dec 15, 7:06 PM"
+    },
+    "outages": [
+        {
+            "latitude": 31.431271497898106,
+            "longitude": -110.66576354631482,
+            "boundary": {
+                "coordLatSW": "31.333216805494999",
+                "coordLngSW": "-110.732007414327",
+                "coordLatNE": "31.526413763695899",
+                "coordLngNE": "-110.565958745014",
+                "coordLatCenter": "31.429815",
+                "coordLngCenter": "-110.64899"
+            },
+            "customers": 106,
+            "cause": null,
+            "comments": "Restoration In Progress",
+            "start_time": "2026-12-15 16:52 MST",
+            "etr": "2026-12-15 19:01 MST",
+            "event": "Unplanned",
+            "division": "USE",
+            "customers_restored": 240,
+            "last_update": "2026-12-15 19:03 MST"
+        },
+        {
+            "latitude": 31.4708552684436,
+            "longitude": -111.018173072207,
+            "boundary": {
+                "coordLatSW": "31.4708552684436",
+                "coordLngSW": "-111.01817307220701",
+                "coordLatNE": "31.4708552684436",
+                "coordLngNE": "-111.01817307220701",
+                "coordLatCenter": "31.470856",
+                "coordLngCenter": "-111.01817"
+            },
+            "customers": 0,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-08-27 07:29 MST",
+            "etr": "2026-08-27 09:30 MST",
+            "event": "Planned",
+            "division": "USE",
+            "customers_restored": 0,
+            "last_update": "2026-08-27 15:22 MST"
+        }
+    ]
+}
