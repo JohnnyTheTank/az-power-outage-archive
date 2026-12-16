@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-16 12:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 41
+    },
+    "outages": [
+        {
+            "latitude": 34.771443884331966,
+            "longitude": -111.77308507102724,
+            "city": "Sedona",
+            "boundary": "Deer Pass Dr to Morgan Dr and Eastern Vista Dr to Arabian Dr",
+            "customers": 41,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-16 01:37:00 MST",
+            "etr": "2026-12-16 06:45:00 MST"
+        }
+    ]
+}
