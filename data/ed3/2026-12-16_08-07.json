@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "ED3",
+        "scraped_at": "2026-12-16 08:07:54 MST",
+        "source": "ED3 NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 5,
+        "total_customers": 37790
+    },
+    "outages": [
+        {
+            "latitude": 32.87696885778938,
+            "longitude": -112.1506837012251,
+            "customers": 2,
+            "cause": null,
+            "comments": null,
+            "boundary": "South Western",
+            "start_time": "2026-12-16 07:59:30 MST",
+            "etr": null,
+            "incident_id": "331390"
+        },
+        {
+            "latitude": 32.96153884222743,
+            "longitude": -112.08281598150043,
+            "customers": 3,
+            "cause": null,
+            "comments": null,
+            "boundary": "Central",
+            "start_time": "2026-12-16 06:57:08 MST",
+            "etr": null,
+            "incident_id": "331387"
+        }
+    ]
+}
