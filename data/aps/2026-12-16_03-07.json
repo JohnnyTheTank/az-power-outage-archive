@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-16 03:07:44 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 30
+    },
+    "outages": [
+        {
+            "latitude": 34.94945044024801,
+            "longitude": -111.6327120025857,
+            "city": "Munds Park",
+            "boundary": "Sequoia Dr. and Deer Run Rd. to Redwood Dr.",
+            "customers": 30,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-15 19:36:00 MST",
+            "etr": "2026-12-15 22:30:00 MST"
+        }
+    ]
+}
