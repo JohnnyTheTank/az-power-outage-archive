@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-16 11:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 64
+    },
+    "outages": [
+        {
+            "latitude": 33.41129736497705,
+            "longitude": -111.652252297464,
+            "boundary": "S 80TH  ST TO N 88TH  ST AND E UNIVERSITY  DR TO E PUEBLO  AVE",
+            "customers": 54,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-16 07:43 MST",
+            "etr": "2026-12-16 16:00 MST"
+        },
+        {
+            "latitude": 33.3934372582087,
+            "longitude": -111.68973551383,
+            "boundary": "S RECKER  RD TO S POWER  RD AND E PUEBLO  AVE TO E SUPERSTITION  FWY",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-16 09:37 MST",
+            "etr": "2026-12-16 11:27 MST"
+        },
+        {
+            "latitude": 33.484572787775406,
+            "longitude": -112.1611833354695,
+            "boundary": "N 51ST  AVE TO N 43RD  AVE AND W OSBORN  RD TO W THOMAS  RD",
+            "customers": 6,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-16 10:29 MST",
+            "etr": "2026-12-16 12:29 MST"
+        },
+        {
+            "latitude": 33.44691203894806,
+            "longitude": -111.631031303808,
+            "boundary": "N ELLSWORTH  RD TO N 96TH  ST AND E MCKELLIPS  RD TO E MCLELLAN  RD",
+            "customers": 2,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-16 01:08 MST",
+            "etr": "2026-12-16 16:00 MST"
+        }
+    ]
+}
