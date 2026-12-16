@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-15 17:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 48
+    },
+    "outages": [
+        {
+            "latitude": 34.38367152869066,
+            "longitude": -112.25150015827282,
+            "city": "Mayer",
+            "boundary": "Jefferson Ave. to Hackberry Rd. and Pine Flats Rd. to Oak Hills Trl.",
+            "customers": 48,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-15 09:36:00 MST",
+            "etr": "2026-12-15 12:40:00 MST"
+        }
+    ]
+}

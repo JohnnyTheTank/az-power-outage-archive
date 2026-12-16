@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-15 17:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 7
+    },
+    "outages": [
+        {
+            "latitude": 33.423341556444754,
+            "longitude": -111.70774827919851,
+            "boundary": "N 56TH  ST TO N RECKER  RD AND E ADOBE  RD TO E MAIN  ST",
+            "customers": 7,
+            "cause": "Downed power lines",
+            "comments": "Power lines are down in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-15 14:17 MST",
+            "etr": "2026-12-15 20:00 MST"
+        }
+    ]
+}
