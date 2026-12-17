@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-17 09:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 39
+    },
+    "outages": [
+        {
+            "latitude": 33.59005419400736,
+            "longitude": -112.28186323284238,
+            "city": "Sun City",
+            "boundary": "Thunderbird Rd to El Rancho and 103rd Ave",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-17 00:30:00 MST",
+            "etr": "2026-12-17 06:30:00 MST"
+        },
+        {
+            "latitude": 32.88158644400804,
+            "longitude": -111.7505357503098,
+            "city": "Casa Grande",
+            "boundary": "10th St to 9th St and Olive Ave to Cameron St",
+            "customers": 18,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-17 01:23:00 MST",
+            "etr": "2026-12-17 04:40:00 MST"
+        },
+        {
+            "latitude": 33.55412621196152,
+            "longitude": -111.90789341764344,
+            "city": "Scottsdale",
+            "boundary": "Via Marina and Via Palma to Via Sierra",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-17 01:27:00 MST",
+            "etr": "2026-12-17 04:30:00 MST"
+        },
+        {
+            "latitude": 34.613741256664056,
+            "longitude": -112.75104020291127,
+            "city": "Skull Valley",
+            "boundary": "ZE Ranch Rd.",
+            "customers": 8,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-17 01:43:00 MST",
+            "etr": "2026-12-17 04:45:00 MST"
+        }
+    ]
+}
