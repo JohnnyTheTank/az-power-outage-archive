@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-16 23:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 3351
+    },
+    "outages": [
+        {
+            "latitude": 33.432058989176696,
+            "longitude": -111.75463694879451,
+            "boundary": "N 32ND  ST TO N 40TH  ST AND E BROWN  RD TO E ADOBE  ST",
+            "customers": 2,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-16 15:33 MST",
+            "etr": "2026-12-17 00:00 MST"
+        },
+        {
+            "latitude": 33.35104146206305,
+            "longitude": -111.980808673506,
+            "boundary": "S WARNER-ELLIOT  LOOP TO S MARICOPA  FWY AND E GUADALUPE  RD TO E WARNER  RD",
+            "customers": 737,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-16 22:51 MST",
+            "etr": "2026-12-17 00:50 MST"
+        },
+        {
+            "latitude": 33.3556172860347,
+            "longitude": -111.98457974882399,
+            "boundary": "S 32ND  ST TO S MARICOPA  FWY AND E BASELINE  RD TO E WARNER  RD",
+            "customers": 1306,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-16 22:51 MST",
+            "etr": "2026-12-17 00:50 MST"
+        },
+        {
+            "latitude": 33.3556172860347,
+            "longitude": -111.98457974882399,
+            "boundary": "S 32ND  ST TO S MARICOPA  FWY AND E BASELINE  RD TO E WARNER  RD",
+            "customers": 1306,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-16 22:55 MST",
+            "etr": "2026-12-17 00:50 MST"
+        }
+    ]
+}
