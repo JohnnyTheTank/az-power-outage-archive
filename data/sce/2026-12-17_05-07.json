@@ -1,0 +1,194 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-17 05:07:11 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 15,
+        "customers_affected": 1271
+    },
+    "outages": [
+        {
+            "latitude": 33.931845439346176,
+            "longitude": -117.99307482543455,
+            "city": "WHITTIER",
+            "boundary": "Los Angeles County",
+            "customers": 23,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-16 21:32:49 MST",
+            "etr": "2026-12-17 07:30:00 MST",
+            "incident_id": "137058617"
+        },
+        {
+            "latitude": 33.829585442061635,
+            "longitude": -117.84754096622848,
+            "city": "ORANGE",
+            "boundary": "Orange County",
+            "customers": 22,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-16 22:47:16 MST",
+            "etr": "2026-12-17 05:30:00 MST",
+            "incident_id": "136986676"
+        },
+        {
+            "latitude": 34.43331906870596,
+            "longitude": -119.86394359258293,
+            "city": "GOLETA",
+            "boundary": "Santa Barbara County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have notified our repair crews",
+            "start_time": "2026-12-15 08:30:00 MST",
+            "etr": "2026-12-18 14:00:00 MST",
+            "incident_id": "137081513"
+        },
+        {
+            "latitude": 33.82924263098926,
+            "longitude": -117.84625689370009,
+            "city": "ORANGE",
+            "boundary": "Orange County",
+            "customers": 0,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-16 22:46:30 MST",
+            "etr": "2026-12-17 05:30:00 MST",
+            "incident_id": "136986710"
+        },
+        {
+            "latitude": 34.32915411762616,
+            "longitude": -118.6022406473114,
+            "city": "Unincorporated Area",
+            "boundary": "Los Angeles County",
+            "customers": 3,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-17 01:22:24 MST",
+            "etr": "2026-12-17 08:00:00 MST",
+            "incident_id": "137107942"
+        },
+        {
+            "latitude": 33.92883422057711,
+            "longitude": -117.99601566892625,
+            "city": "EAST LA MIRADA",
+            "boundary": "Los Angeles County",
+            "customers": 136,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-16 21:33:01 MST",
+            "etr": "2026-12-17 07:30:00 MST",
+            "incident_id": "137058589"
+        },
+        {
+            "latitude": 34.280426264255134,
+            "longitude": -118.88558624092876,
+            "city": "MOORPARK",
+            "boundary": "Ventura County",
+            "customers": 60,
+            "cause": "Transformer Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 02:00:00 MST",
+            "etr": "2026-12-17 07:00:00 MST",
+            "incident_id": "137065711"
+        },
+        {
+            "latitude": 37.494482463278125,
+            "longitude": -118.34466836957574,
+            "city": "Unincorporated Area",
+            "boundary": "Mono County",
+            "customers": 43,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-16 00:03:00 MST",
+            "etr": "2026-12-17 06:00:00 MST",
+            "incident_id": "137100983"
+        },
+        {
+            "latitude": 33.837576671693476,
+            "longitude": -117.22299793872656,
+            "city": "PERRIS",
+            "boundary": "Riverside County",
+            "customers": 50,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-17 01:35:21 MST",
+            "etr": "2026-12-17 16:30:00 MST",
+            "incident_id": "137107958"
+        },
+        {
+            "latitude": 33.82923805659368,
+            "longitude": -117.84652810586415,
+            "city": "ORANGE",
+            "boundary": "Orange County",
+            "customers": 109,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-16 22:47:00 MST",
+            "etr": "2026-12-17 05:30:00 MST",
+            "incident_id": "136986681"
+        },
+        {
+            "latitude": 33.933909878062245,
+            "longitude": -117.93219871423686,
+            "city": "LA HABRA",
+            "boundary": "Orange County",
+            "customers": 46,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 01:30:00 MST",
+            "etr": "2026-12-17 06:00:00 MST",
+            "incident_id": "137058673"
+        },
+        {
+            "latitude": 37.50694294197887,
+            "longitude": -118.35311208678375,
+            "city": "Unincorporated Area",
+            "boundary": "Mono County",
+            "customers": 335,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-16 08:00:00 MST",
+            "etr": "2026-12-17 06:00:00 MST",
+            "incident_id": "137063172"
+        },
+        {
+            "latitude": 34.26635334310007,
+            "longitude": -118.88894619790787,
+            "city": "MOORPARK",
+            "boundary": "Ventura County",
+            "customers": 16,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-16 23:02:20 MST",
+            "etr": "2026-12-17 09:30:00 MST",
+            "incident_id": "137107769"
+        },
+        {
+            "latitude": 34.261374415103816,
+            "longitude": -118.78261659007681,
+            "city": "SIMI VALLEY",
+            "boundary": "Ventura County",
+            "customers": 312,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-16 21:00:14 MST",
+            "etr": "2026-12-17 06:00:00 MST",
+            "incident_id": "137060163"
+        },
+        {
+            "latitude": 33.82145270980541,
+            "longitude": -117.85514501736064,
+            "city": "ORANGE",
+            "boundary": "Orange County",
+            "customers": 115,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-16 22:45:18 MST",
+            "etr": "2026-12-17 05:30:00 MST",
+            "incident_id": "136986655"
+        }
+    ]
+}
