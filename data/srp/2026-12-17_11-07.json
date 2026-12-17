@@ -1,0 +1,114 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-17 11:07:44 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 10,
+        "customers_affected": 97
+    },
+    "outages": [
+        {
+            "latitude": 33.335393606161304,
+            "longitude": -111.63830312385599,
+            "boundary": "S HAWES  RD TO S ELLSWORTH  RD AND E SANTAN  FWY TO E STARFIRE  AVE",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 07:04 MST",
+            "etr": "2026-12-17 14:00 MST"
+        },
+        {
+            "latitude": 33.418189767157855,
+            "longitude": -111.573553913589,
+            "boundary": "N MERIDIAN  RD TO N IRONWOOD  DR AND W SUPERSTITION  BLVD TO W APACHE  TRL",
+            "customers": 21,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 07:53 MST",
+            "etr": "2026-12-17 14:00 MST"
+        },
+        {
+            "latitude": 33.3643263551169,
+            "longitude": -111.9658897227785,
+            "boundary": "S MARICOPA  FWY TO S AVENIDA DEL YAQUI   AND E CALLE SONORA   TO W MINERAL  RD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 08:12 MST",
+            "etr": "2026-12-17 16:00 MST"
+        },
+        {
+            "latitude": 33.3643263551169,
+            "longitude": -111.9658897227785,
+            "boundary": "S MARICOPA  FWY TO S AVENIDA DEL YAQUI   AND E CALLE SONORA   TO W MINERAL  RD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 08:12 MST",
+            "etr": "2026-12-17 16:00 MST"
+        },
+        {
+            "latitude": 33.5170646253781,
+            "longitude": -112.13051000180499,
+            "boundary": "N 35TH  AVE TO N 31ST  AVE AND W BETHANY HOME  RD TO W CAMELBACK  RD",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 08:21 MST",
+            "etr": "2026-12-17 12:30 MST"
+        },
+        {
+            "latitude": 33.3640141637976,
+            "longitude": -111.740167146316,
+            "boundary": "N VAL VISTA  DR TO N CONSTELLATION  WAY AND E HOUSTON  AVE TO E ELLIOT  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 08:31 MST",
+            "etr": "2026-12-17 12:29 MST"
+        },
+        {
+            "latitude": 33.4774121744278,
+            "longitude": -112.01778511397751,
+            "boundary": "N 28TH  ST TO N 32ND  ST AND E THOMAS  RD TO E OAK  ST",
+            "customers": 13,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-17 06:51 MST",
+            "etr": "2026-12-17 15:00 MST"
+        },
+        {
+            "latitude": 33.469194087868246,
+            "longitude": -112.3099201999825,
+            "boundary": "N 119TH  AVE TO N AVONDALE  BLVD AND W ENCANTO  BLVD TO W MCDOWELL  RD",
+            "customers": 7,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 10:28 MST",
+            "etr": "2026-12-17 12:27 MST"
+        },
+        {
+            "latitude": 33.2092201175567,
+            "longitude": -111.546905776704,
+            "boundary": "N GANTZEL  RD TO N COYOTE  RD AND E COMBS  RD TO E HASH KNIFE DRAW  RD",
+            "customers": 18,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-17 10:39 MST",
+            "etr": "2026-12-17 12:37 MST"
+        },
+        {
+            "latitude": 33.566000023673595,
+            "longitude": -112.19081890732599,
+            "boundary": "N 63RD  AVE TO N 59TH  AVE AND W MOUNTAIN VIEW  RD TO W BUTLER  DR",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-17 10:44 MST",
+            "etr": "2026-12-17 12:00 MST"
+        }
+    ]
+}
