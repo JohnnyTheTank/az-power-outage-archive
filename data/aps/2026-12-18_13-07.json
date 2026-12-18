@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-18 13:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 68
+    },
+    "outages": [
+        {
+            "latitude": 33.45944564392285,
+            "longitude": -112.06104990334515,
+            "city": "Phoenix",
+            "boundary": "Portland St. to Roosevelt St. and 9th St. to 10th St",
+            "customers": 38,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-18 02:06:00 MST",
+            "etr": "2026-12-18 08:00:00 MST"
+        },
+        {
+            "latitude": 33.56187447116784,
+            "longitude": -112.05979914483908,
+            "city": "Phoenix",
+            "boundary": "Orchid Ln. to Seldon Ln. and 10th St. to 12th St.",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-18 02:07:00 MST",
+            "etr": "2026-12-18 08:00:00 MST"
+        },
+        {
+            "latitude": 33.651471032918984,
+            "longitude": -112.14155737635042,
+            "city": "Avondale",
+            "boundary": "Union Hills Dr to Michigan Ave and 39th Ave",
+            "customers": 22,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-18 04:04:00 MST",
+            "etr": "2026-12-18 06:40:00 MST"
+        }
+    ]
+}
