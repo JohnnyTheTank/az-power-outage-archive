@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-18 02:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 33.4080196772305,
+            "longitude": -111.903546899405,
+            "boundary": "S MCCLINTOCK  DR TO S COUNTRY CLUB  WAY AND E APACHE  BLVD TO E ALAMEDA  DR",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-18 01:15 MST",
+            "etr": "2026-12-18 05:00 MST"
+        }
+    ]
+}
