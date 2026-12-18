@@ -1,0 +1,182 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-18 09:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 14,
+        "customers_affected": 1917
+    },
+    "outages": [
+        {
+            "latitude": 33.991259000179255,
+            "longitude": -117.66142997207675,
+            "city": "CHINO",
+            "boundary": "San Bernardino County",
+            "customers": 43,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 15:30:00 MST",
+            "incident_id": "137073479"
+        },
+        {
+            "latitude": 34.00303110543659,
+            "longitude": -117.12828171765098,
+            "city": "Unincorporated Area",
+            "boundary": "Riverside County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 16:00:00 MST",
+            "incident_id": "137065884"
+        },
+        {
+            "latitude": 34.0733333519791,
+            "longitude": -117.63752575565394,
+            "city": "ONTARIO",
+            "boundary": "San Bernardino County",
+            "customers": 222,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 16:00:00 MST",
+            "incident_id": "137074015"
+        },
+        {
+            "latitude": 33.77016541819399,
+            "longitude": -117.88246258931798,
+            "city": "SANTA ANA",
+            "boundary": "Orange County",
+            "customers": 136,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 13:00:00 MST",
+            "incident_id": "137032552"
+        },
+        {
+            "latitude": 33.639529452794875,
+            "longitude": -117.90256342237117,
+            "city": "COSTA MESA",
+            "boundary": "Orange County",
+            "customers": 29,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 17:00:00 MST",
+            "incident_id": "137070285"
+        },
+        {
+            "latitude": 35.254234230791305,
+            "longitude": -116.67009783685403,
+            "city": "Unincorporated Area",
+            "boundary": "San Bernardino County",
+            "customers": 0,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 17:00:00 MST",
+            "incident_id": "137064022"
+        },
+        {
+            "latitude": 34.53899315576496,
+            "longitude": -117.26590803529602,
+            "city": "APPLE VALLEY",
+            "boundary": "San Bernardino County",
+            "customers": 55,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 15:00:00 MST",
+            "incident_id": "137049342"
+        },
+        {
+            "latitude": 34.43331906870596,
+            "longitude": -119.86394359258293,
+            "city": "GOLETA",
+            "boundary": "Santa Barbara County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have notified our repair crews",
+            "start_time": "2026-12-15 08:30:00 MST",
+            "etr": "2026-12-18 14:00:00 MST",
+            "incident_id": "137081513"
+        },
+        {
+            "latitude": 34.15606202099156,
+            "longitude": -118.92977433022872,
+            "city": "Unincorporated Area",
+            "boundary": "Ventura County",
+            "customers": 13,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 17:30:00 MST",
+            "incident_id": "137067773"
+        },
+        {
+            "latitude": 33.980806302620856,
+            "longitude": -118.21023635777476,
+            "city": "HUNTINGTON PARK",
+            "boundary": "Los Angeles County",
+            "customers": 0,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 17:00:00 MST",
+            "incident_id": "137064930"
+        },
+        {
+            "latitude": 33.97637994857342,
+            "longitude": -118.02416320964596,
+            "city": "WHITTIER",
+            "boundary": "Los Angeles County",
+            "customers": 29,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 19:00:00 MST",
+            "incident_id": "137064789"
+        },
+        {
+            "latitude": 33.93863863704768,
+            "longitude": -117.9982397951618,
+            "city": "WHITTIER",
+            "boundary": "Los Angeles County",
+            "customers": 74,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 16:00:00 MST",
+            "incident_id": "137064419"
+        },
+        {
+            "latitude": 33.990346072593915,
+            "longitude": -117.65646293624089,
+            "city": "CHINO",
+            "boundary": "San Bernardino County",
+            "customers": 1067,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:00:00 MST",
+            "etr": "2026-12-18 15:30:00 MST",
+            "incident_id": "137073686"
+        },
+        {
+            "latitude": 34.44497998177952,
+            "longitude": -119.84705534339493,
+            "city": "GOLETA",
+            "boundary": "Santa Barbara County",
+            "customers": 247,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 09:03:15 MST",
+            "etr": "2026-12-18 16:00:00 MST",
+            "incident_id": "137065840"
+        }
+    ]
+}
