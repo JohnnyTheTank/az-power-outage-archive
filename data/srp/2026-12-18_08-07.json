@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-18 08:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 20
+    },
+    "outages": [
+        {
+            "latitude": 33.322786826157596,
+            "longitude": -111.878340376294,
+            "boundary": "N RAINTREE  WAY TO N ARROWHEAD  DR AND W WARNER  RD TO W RAY  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-18 05:01 MST",
+            "etr": "2026-12-18 11:30 MST"
+        },
+        {
+            "latitude": 33.335393606161304,
+            "longitude": -111.63830312385599,
+            "boundary": "S HAWES  RD TO S ELLSWORTH  RD AND E SANTAN  FWY TO E STARFIRE  AVE",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-18 06:51 MST",
+            "etr": "2026-12-18 14:00 MST"
+        },
+        {
+            "latitude": 33.476527132925,
+            "longitude": -112.31270893934749,
+            "boundary": "N EL MIRAGE  RD TO N AVONDALE  BLVD AND W THOMAS  RD TO W ENCANTO  BLVD",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-18 07:55 MST",
+            "etr": "2026-12-18 09:53 MST"
+        },
+        {
+            "latitude": 33.4744924517469,
+            "longitude": -111.9121801768355,
+            "boundary": "N MILLER  RD TO N HAYDEN  RD AND E THOMAS  RD TO E MCDOWELL  RD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-18 08:00 MST",
+            "etr": "2026-12-18 09:58 MST"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-18 08:07:34 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "incident_id": 21902,
+            "latitude": 32.079103999681074,
+            "longitude": -110.35995100000547,
+            "city": "Benson",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-17 16:31:34 MST",
+            "etr": "2026-12-17 19:31:34 MST",
+            "restored_time": null
+        }
+    ]
+}
