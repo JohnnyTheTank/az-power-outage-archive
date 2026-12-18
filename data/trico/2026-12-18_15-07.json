@@ -1,0 +1,92 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-18 15:07:54 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 8,
+        "total_customers": 58137
+    },
+    "outages": [
+        {
+            "latitude": 32.32982820098913,
+            "longitude": -111.29990726182275,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Avra Valley South",
+            "start_time": "2026-12-14 10:52:27 MST",
+            "etr": null,
+            "incident_id": "390870"
+        },
+        {
+            "latitude": 32.17686223656927,
+            "longitude": -111.10943747210439,
+            "customers": 1,
+            "cause": "74 FIRE",
+            "comments": "Planned outage",
+            "boundary": "Bopp Rd",
+            "start_time": "2026-12-06 09:07:05 MST",
+            "etr": null,
+            "incident_id": "390785"
+        },
+        {
+            "latitude": 32.43770237737351,
+            "longitude": -111.32282328472382,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Avra Valley North",
+            "start_time": "2026-12-17 07:33:36 MST",
+            "etr": null,
+            "incident_id": "390886"
+        },
+        {
+            "latitude": 31.57866463758967,
+            "longitude": -111.2911576709542,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Arivaca",
+            "start_time": "2026-12-18 08:38:42 MST",
+            "etr": null,
+            "incident_id": "390897"
+        },
+        {
+            "latitude": 32.242456059195845,
+            "longitude": -111.231473603469,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Milewide Rd",
+            "start_time": "2026-12-18 08:00:00 MST",
+            "etr": "2026-12-18 12:00:00 MST",
+            "incident_id": "390878"
+        },
+        {
+            "latitude": 31.954076785210997,
+            "longitude": -110.77551571464498,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Corona de Tucson",
+            "start_time": "2026-12-11 08:13:09 MST",
+            "etr": null,
+            "incident_id": "390823"
+        },
+        {
+            "latitude": 32.32790775471106,
+            "longitude": -111.17560737594184,
+            "customers": 2,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-12-15 08:00:00 MST",
+            "etr": "2026-12-15 11:00:00 MST",
+            "incident_id": "390822"
+        }
+    ]
+}
