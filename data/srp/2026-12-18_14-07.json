@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-18 14:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 11
+    },
+    "outages": [
+        {
+            "latitude": 33.49453264532305,
+            "longitude": -112.021159760269,
+            "boundary": "N 24TH  ST TO N 32ND  ST AND E CAMPBELL  AVE TO E OSBORN  RD",
+            "customers": 11,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-18 13:27 MST",
+            "etr": "2026-12-18 18:31 MST"
+        }
+    ]
+}
