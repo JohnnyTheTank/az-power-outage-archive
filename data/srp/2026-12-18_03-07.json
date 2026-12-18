@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-18 03:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 33.4617761885279,
+            "longitude": -111.927201751781,
+            "boundary": "N 68TH  ST TO N MILLER  RD AND E MCDOWELL  RD TO E CONTINENTAL  DR",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-18 02:36 MST",
+            "etr": "2026-12-18 04:29 MST"
+        }
+    ]
+}
