@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-18 07:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 255
+    },
+    "outages": [
+        {
+            "latitude": 33.76549904312928,
+            "longitude": -117.80063783486492,
+            "city": "TUSTIN FOOTHILLS",
+            "boundary": "Orange County",
+            "customers": 7,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-17 22:19:18 MST",
+            "etr": "2026-12-18 07:00:00 MST",
+            "incident_id": "137112913"
+        },
+        {
+            "latitude": 34.43331906870596,
+            "longitude": -119.86394359258293,
+            "city": "GOLETA",
+            "boundary": "Santa Barbara County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have notified our repair crews",
+            "start_time": "2026-12-15 08:30:00 MST",
+            "etr": "2026-12-18 14:00:00 MST",
+            "incident_id": "137081513"
+        },
+        {
+            "latitude": 34.030161325458856,
+            "longitude": -117.59792843205328,
+            "city": "ONTARIO",
+            "boundary": "San Bernardino County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have completed this repair",
+            "start_time": "2026-12-17 23:00:00 MST",
+            "etr": "2026-12-18 07:00:20 MST",
+            "incident_id": "136904130"
+        },
+        {
+            "latitude": 34.07239409307906,
+            "longitude": -117.61749907852746,
+            "city": "ONTARIO",
+            "boundary": "San Bernardino County",
+            "customers": 190,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-18 03:09:32 MST",
+            "etr": "2026-12-18 15:00:00 MST",
+            "incident_id": "137115018"
+        },
+        {
+            "latitude": 34.16377310066025,
+            "longitude": -117.28080025577047,
+            "city": "SAN BERNARDINO",
+            "boundary": "San Bernardino County",
+            "customers": 56,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 21:00:00 MST",
+            "etr": "2026-12-18 07:30:00 MST",
+            "incident_id": "137070107"
+        }
+    ]
+}
