@@ -241,15 +241,16 @@ class PerStateFilesTests(unittest.TestCase):
             self._archive(root)
             build_static.build(root, out, ["AZ", "CA", "NM"])
             self.assertEqual(sorted(os.listdir(os.path.join(out, "months"))), [
-                "2026-11.json", "2026-12.ca.json", "2026-12.json", "2026-12.nm.json",
+                "2026-11.json", "2026-12.ca.w1.json", "2026-12.json", "2026-12.nm.json",
             ])
             arizona = self._json(out, "months/2026-12.json")
             self.assertEqual({s["p"] for s in arizona["snapshots"]}, {"aps"})
-            self.assertEqual({s["p"] for s in self._json(out, "months/2026-12.ca.json")["snapshots"]}, {"pge"})
+            self.assertEqual({s["p"] for s in self._json(out, "months/2026-12.ca.w1.json")["snapshots"]}, {"pge"})
             states = {"aps": "AZ", "pge": "CA", "pnm": "NM"}
             self.assertEqual(self._json(out, "index.json")["provider_states"], states)
             self.assertEqual(self._json(out, "metadata.json")["provider_states"], states)
             self.assertEqual(self._json(out, "index.json")["months"], ["2026-11", "2026-12"])
+            self.assertEqual(self._json(out, "index.json")["weekly_states"], ["CA"])
 
     def test_state_summaries(self):
         with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as out:
@@ -281,6 +282,7 @@ class PerStateFilesTests(unittest.TestCase):
             build_static.build(root, out, ["AZ"])   # back to Arizona only
             self.assertEqual(sorted(os.listdir(os.path.join(out, "months"))), ["2026-11.json", "2026-12.json"])
             self.assertNotIn("provider_states", self._json(out, "index.json"))
+            self.assertNotIn("weekly_states", self._json(out, "index.json"))
             self.assertNotIn("provider_states", self._json(out, "metadata.json"))
             self.assertNotIn("states", self._json(out, "public-summary.json"))
 
@@ -288,7 +290,54 @@ class PerStateFilesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as out:
             self._archive(root)
             build_static.build(root, out, ["CA"])
-            self.assertEqual(os.listdir(os.path.join(out, "months")), ["2026-12.ca.json"])
+            self.assertEqual(os.listdir(os.path.join(out, "months")), ["2026-12.ca.w1.json"])
+            # The site needs the state list to find the files, even for one state.
+            self.assertEqual(self._json(out, "index.json")["provider_states"], {"pge": "CA"})
+            self.assertEqual(self._json(out, "index.json")["weekly_states"], ["CA"])
+
+    def test_new_mexico_is_not_split(self):
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as out:
+            self._archive(root)
+            build_static.build(root, out, ["NM"])
+            self.assertEqual(os.listdir(os.path.join(out, "months")), ["2026-12.nm.json"])
+            self.assertNotIn("weekly_states", self._json(out, "index.json"))
+
+    def test_week_of_month(self):
+        cases = {1: 1, 7: 1, 8: 2, 14: 2, 15: 3, 21: 3, 22: 4, 28: 4, 29: 4, 31: 4}
+        for day, week in cases.items():
+            self.assertEqual(build_static.week_of_month(day), week, day)
+
+    def test_california_is_split_into_weeks(self):
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as out:
+            self._write(root, "aps", "2026-12-01_12-00", [_outage(PHOENIX)])
+            stamps = ["2026-12-07_23-07", "2026-12-08_00-07", "2026-12-21_23-07",
+                      "2026-12-22_00-07", "2026-12-31_23-07", "2027-01-01_00-07"]
+            for stamp in stamps:
+                self._write(root, "pge", stamp, [_outage(SAN_FRANCISCO, 40)])
+            build_static.build(root, out, ["AZ", "CA"])
+            self.assertEqual(sorted(os.listdir(os.path.join(out, "months"))), [
+                "2026-12.ca.w1.json", "2026-12.ca.w2.json", "2026-12.ca.w3.json",
+                "2026-12.ca.w4.json", "2026-12.json", "2027-01.ca.w1.json",
+            ])
+            week4 = self._json(out, "months/2026-12.ca.w4.json")
+            self.assertEqual((week4["month"], week4["week"]), ("2026-12", 4))
+            self.assertEqual([s["t"][:10] for s in week4["snapshots"]], ["2026-12-22", "2026-12-31"])
+            self.assertNotIn("week", self._json(out, "months/2026-12.json"))
+            self.assertEqual(self._json(out, "index.json")["months"], ["2026-12", "2027-01"])
+            # Every snapshot is in exactly one file.
+            names = [n for n in os.listdir(os.path.join(out, "months")) if ".ca." in n]
+            found = sorted(s["f"] for n in names for s in self._json(out, f"months/{n}")["snapshots"])
+            self.assertEqual(found, sorted(f"{stamp}.json" for stamp in stamps))
+
+    def test_switching_to_weekly_removes_the_old_month_file(self):
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as out:
+            self._archive(root)
+            os.makedirs(os.path.join(out, "months"))
+            with open(os.path.join(out, "months", "2026-12.ca.json"), "w") as f:
+                f.write("{}")
+            _, _, changed = build_static.build(root, out, ["AZ", "CA", "NM"])
+            self.assertIn("months/2026-12.ca.json (removed)", changed)
+            self.assertNotIn("2026-12.ca.json", os.listdir(os.path.join(out, "months")))
 
 
 if __name__ == "__main__":

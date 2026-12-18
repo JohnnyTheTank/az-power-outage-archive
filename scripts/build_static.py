@@ -21,19 +21,23 @@ Output (all JSON, written into --out):
     months/YYYY-MM.json  every Arizona snapshot scraped in that month, with
                      its normalized outages
     months/YYYY-MM.<state>.json  the same for each other published state,
-                     e.g. months/2026-12.ca.json, so a visitor only downloads
+                     e.g. months/2026-12.nm.json, so a visitor only downloads
                      the states they look at
+    months/YYYY-MM.<state>.wN.json  states with a lot of data (California)
+                     are split into four parts a month: w1 = days 1-7,
+                     w2 = 8-14, w3 = 15-21, w4 = 22 to the month's end
     public-summary.json  aggregate numbers for the public landing page (live
                      counts, 90-day trend, outage length and size shares).
                      The only file the site serves without the dashboard
                      password, so it holds totals across all utilities and
                      never names a utility.
 
-When the published utilities span more than one state, index.json and
+When any state other than Arizona is published, index.json and
 metadata.json also carry "provider_states" (provider -> state), and
-public-summary.json carries a "states" block with the same numbers for each
-state. With one state the output is exactly as before, so the current site
-keeps working until it is updated to read the per-state files.
+index.json carries "weekly_states" if any published state is split into
+parts. With several states, public-summary.json also carries a "states" block
+with the same numbers for each state. With Arizona alone the output is exactly
+as before, so the site's older code keeps working.
 
 Only providers in the published states are included: ``--states`` or the
 PUBLISHED_STATES environment variable, a comma-separated list such as
@@ -70,6 +74,11 @@ DEFAULT_PUBLISHED_STATES = "AZ"
 # Month files for this state keep the original name (months/YYYY-MM.json);
 # other states get a suffix. data.js applies the same rule.
 UNSUFFIXED_STATE = "AZ"
+# These states' months are split into four parts (see week_of_month), so the
+# dashboard's default ten-day view downloads a few small files instead of
+# whole months: a calm California month is about 16 MB, and a storm month
+# several times that. data.js reads the list from index.json "weekly_states".
+WEEKLY_STATES = ("CA",)
 STATE_NAMES = {"AZ": "Arizona", "CA": "California", "NM": "New Mexico"}
 
 # Public landing-page summary (public-summary.json).
@@ -181,10 +190,22 @@ def _bin(value, edges):
     return len(edges)
 
 
-def month_file(month, state):
-    if state == UNSUFFIXED_STATE:
-        return f"months/{month}.json"
-    return f"months/{month}.{state.lower()}.json"
+def week_of_month(day):
+    """Part of the month a day falls in: 1-7 -> 1, 8-14 -> 2, 15-21 -> 3, 22+ -> 4."""
+    return min(4, (day - 1) // 7 + 1)
+
+
+def month_file(month, state, week=None):
+    base = f"months/{month}" if state == UNSUFFIXED_STATE else f"months/{month}.{state.lower()}"
+    return f"{base}.w{week}.json" if week else f"{base}.json"
+
+
+def file_key(scraped_at, state):
+    """(month, state, week) of the file a snapshot goes in; week is None
+    unless the state is split. data.js monthFile() applies the same rule."""
+    month = scraped_at[:7]
+    week = week_of_month(int(scraped_at[8:10])) if state in WEEKLY_STATES else None
+    return month, state, week
 
 
 def build_public_summary(snapshots, first_day=None):
@@ -323,14 +344,16 @@ def build(data_dir, out_dir, states=(DEFAULT_PUBLISHED_STATES,)):
     fields = next((list(s["outages"][0].keys()) for s in snapshots if s["outages"]), [])
 
     provider_states = {p: state_for(p) for p in providers}
-    multi_state = len(set(provider_states.values())) > 1
+    published = set(provider_states.values())
+    multi_state = len(published) > 1
+    weekly_states = sorted(published & set(WEEKLY_STATES))
 
-    months = defaultdict(list)       # (month, state) -> entries
+    months = defaultdict(list)       # (month, state, week) -> entries
     index_rows = []
     latest = {}
     for s in snapshots:
         entry = snapshot_entry(s)
-        months[(s["scraped_at"][:7], provider_states[s["provider"]])].append(entry)
+        months[file_key(s["scraped_at"], provider_states[s["provider"]])].append(entry)
         index_rows.append([
             provider_index[s["provider"]],
             s["scraped_at"],
@@ -352,10 +375,14 @@ def build(data_dir, out_dir, states=(DEFAULT_PUBLISHED_STATES,)):
             changed.append(rel)
 
     month_files = {}
-    for (month, state), entries in sorted(months.items()):
-        rel = month_file(month, state)
+    for (month, state, week), entries in sorted(months.items(), key=lambda kv: (kv[0][0], kv[0][1], kv[0][2] or 0)):
+        rel = month_file(month, state, week)
         month_files[rel] = True
-        put(rel, {"v": FORMAT_VERSION, "month": month, "snapshots": entries})
+        body = {"v": FORMAT_VERSION, "month": month}
+        if week:
+            body["week"] = week
+        body["snapshots"] = entries
+        put(rel, body)
 
     # Remove month files for months (or states) no longer published.
     for name in os.listdir(months_dir):
@@ -367,14 +394,17 @@ def build(data_dir, out_dir, states=(DEFAULT_PUBLISHED_STATES,)):
         "v": FORMAT_VERSION,
         "providers": providers,
         "fields": fields,
-        "months": sorted({month for month, _ in months}),
+        "months": sorted({key[0] for key in months}),
         "snapshots": index_rows,
     }
     metadata = build_metadata(snapshots, stats)
     summary = build_public_summary(snapshots)
-    if multi_state:
+    if published != {UNSUFFIXED_STATE}:
         index["provider_states"] = provider_states
         metadata["provider_states"] = provider_states
+        if weekly_states:
+            index["weekly_states"] = weekly_states
+    if multi_state:
         summary["states"] = build_state_summaries(snapshots, provider_states)
     put("index.json", index)
     put("latest.json", {
