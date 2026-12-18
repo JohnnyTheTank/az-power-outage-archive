@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-18 05:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 111
+    },
+    "outages": [
+        {
+            "latitude": 33.65580074910075,
+            "longitude": -114.22859572915286,
+            "city": "Quartzsite",
+            "boundary": "Main St. to Dewitt Rd. and Quartzsite Blvd to Cieneco Ln.",
+            "customers": 111,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-17 20:22:00 MST",
+            "etr": "2026-12-18 01:00:00 MST"
+        }
+    ]
+}

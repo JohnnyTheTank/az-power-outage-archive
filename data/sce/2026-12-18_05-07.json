@@ -1,0 +1,194 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-18 05:07:54 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 15,
+        "customers_affected": 5412
+    },
+    "outages": [
+        {
+            "latitude": 33.545023670308915,
+            "longitude": -117.19023587995315,
+            "city": "MURRIETA",
+            "boundary": "Riverside County",
+            "customers": 3169,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 01:25:20 MST",
+            "etr": "2026-12-18 05:00:00 MST",
+            "incident_id": "137068695"
+        },
+        {
+            "latitude": 33.8027852862971,
+            "longitude": -118.36244464564291,
+            "city": "PALOS VERDES ESTATES",
+            "boundary": "Los Angeles County",
+            "customers": 9,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-17 21:04:50 MST",
+            "etr": "2026-12-18 08:00:55 MST",
+            "incident_id": "137112668"
+        },
+        {
+            "latitude": 34.47428314820296,
+            "longitude": -117.30792805682744,
+            "city": "VICTORVILLE",
+            "boundary": "San Bernardino County",
+            "customers": 727,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 23:00:00 MST",
+            "etr": "2026-12-18 06:00:00 MST",
+            "incident_id": "137060086"
+        },
+        {
+            "latitude": 33.76549904312928,
+            "longitude": -117.80063783486492,
+            "city": "TUSTIN FOOTHILLS",
+            "boundary": "Orange County",
+            "customers": 7,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-17 22:19:18 MST",
+            "etr": "2026-12-18 07:00:00 MST",
+            "incident_id": "137112913"
+        },
+        {
+            "latitude": 34.43331906870596,
+            "longitude": -119.86394359258293,
+            "city": "GOLETA",
+            "boundary": "Santa Barbara County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have notified our repair crews",
+            "start_time": "2026-12-15 08:30:00 MST",
+            "etr": "2026-12-18 14:00:00 MST",
+            "incident_id": "137081513"
+        },
+        {
+            "latitude": 33.61512982774494,
+            "longitude": -117.90078405293112,
+            "city": "NEWPORT BEACH",
+            "boundary": "Orange County",
+            "customers": 8,
+            "cause": "Equipment Problems",
+            "comments": "We have completed this repair",
+            "start_time": "2026-12-17 18:34:03 MST",
+            "etr": null,
+            "incident_id": "137112626"
+        },
+        {
+            "latitude": 33.75854501289815,
+            "longitude": -117.82752858129817,
+            "city": "TUSTIN",
+            "boundary": "Orange County",
+            "customers": 8,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 02:00:00 MST",
+            "etr": "2026-12-18 08:00:00 MST",
+            "incident_id": "137064343"
+        },
+        {
+            "latitude": 34.167506295900125,
+            "longitude": -117.28283301659599,
+            "city": "SAN BERNARDINO",
+            "boundary": "San Bernardino County",
+            "customers": 248,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 21:00:00 MST",
+            "etr": "2026-12-18 07:30:00 MST",
+            "incident_id": "137070164"
+        },
+        {
+            "latitude": 34.02918446087796,
+            "longitude": -117.5976223715444,
+            "city": "ONTARIO",
+            "boundary": "San Bernardino County",
+            "customers": 118,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 23:00:00 MST",
+            "etr": "2026-12-18 09:00:00 MST",
+            "incident_id": "136904130"
+        },
+        {
+            "latitude": 34.07252565687643,
+            "longitude": -117.16391245735103,
+            "city": "REDLANDS",
+            "boundary": "San Bernardino County",
+            "customers": 2,
+            "cause": "Analyzing Problem",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-18 03:36:20 MST",
+            "etr": null,
+            "incident_id": "137115042"
+        },
+        {
+            "latitude": 34.19774677718537,
+            "longitude": -118.18982828472474,
+            "city": "LA CANADA FLINTRIDGE",
+            "boundary": "Los Angeles County",
+            "customers": 44,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 01:00:07 MST",
+            "etr": "2026-12-18 07:00:00 MST",
+            "incident_id": "137059869"
+        },
+        {
+            "latitude": 34.07239409307906,
+            "longitude": -117.61749907852746,
+            "city": "ONTARIO",
+            "boundary": "San Bernardino County",
+            "customers": 190,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-18 03:09:32 MST",
+            "etr": "2026-12-18 07:00:00 MST",
+            "incident_id": "137115018"
+        },
+        {
+            "latitude": 34.163032394037224,
+            "longitude": -117.28187175905487,
+            "city": "SAN BERNARDINO",
+            "boundary": "San Bernardino County",
+            "customers": 329,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 21:00:00 MST",
+            "etr": "2026-12-18 07:30:00 MST",
+            "incident_id": "137070107"
+        },
+        {
+            "latitude": 33.79288182774214,
+            "longitude": -118.19154123542762,
+            "city": "LONG BEACH",
+            "boundary": "Los Angeles County",
+            "customers": 541,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-17 21:00:00 MST",
+            "etr": "2026-12-18 09:00:56 MST",
+            "incident_id": "137064865"
+        },
+        {
+            "latitude": 33.633656107737224,
+            "longitude": -117.29123149105305,
+            "city": "LAKE ELSINORE",
+            "boundary": "Riverside County",
+            "customers": 11,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 05:01:05 MST",
+            "etr": "2026-12-18 07:00:00 MST",
+            "incident_id": "136985495"
+        }
+    ]
+}
