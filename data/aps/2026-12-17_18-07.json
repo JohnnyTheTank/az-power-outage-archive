@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-17 18:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 21
+    },
+    "outages": [
+        {
+            "latitude": 33.537532671174816,
+            "longitude": -112.08447233261984,
+            "city": "Phoenix",
+            "boundary": "Glendale Ave to Flynn Ln and 8th Ave",
+            "customers": 8,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-17 09:27:00 MST",
+            "etr": "2026-12-17 13:00:00 MST"
+        },
+        {
+            "latitude": 33.403581562147274,
+            "longitude": -110.7893464595799,
+            "city": "Globe",
+            "boundary": "North St to Mesa St and Hill St to Sutherland St",
+            "customers": 13,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-17 10:06:00 MST",
+            "etr": "2026-12-17 13:45:00 MST"
+        }
+    ]
+}
