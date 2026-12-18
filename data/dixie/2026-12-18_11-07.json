@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "DIXIE",
+        "scraped_at": "2026-12-18 11:07:39 MST",
+        "source": "DIXIE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1,
+        "total_customers": 36962
+    },
+    "outages": [
+        {
+            "latitude": 36.78071353749038,
+            "longitude": -114.0100166765545,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Mohave County",
+            "start_time": "2026-12-18 10:13:55 MST",
+            "etr": "2026-12-18 12:15:00 MST",
+            "incident_id": "263926"
+        }
+    ]
+}
