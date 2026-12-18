@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-17 23:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 43
+    },
+    "outages": [
+        {
+            "latitude": 33.763709481991484,
+            "longitude": -111.9592508156989,
+            "city": "Cave Creek",
+            "boundary": "Wildcat Dr. to Montgomery Rd. and 56th St. to 58th St.",
+            "customers": 14,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-17 13:00:00 MST",
+            "etr": "2026-12-17 22:00:00 MST"
+        },
+        {
+            "latitude": 33.65728245916265,
+            "longitude": -112.01570848861145,
+            "city": "Phoenix",
+            "boundary": "Rosemonte Dr. to Union Hills Dr. and 30th St. to 32nd St.",
+            "customers": 29,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-17 15:00:00 MST",
+            "etr": "2026-12-17 18:00:00 MST"
+        }
+    ]
+}
