@@ -1,0 +1,38 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-18 01:07:04 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 10
+    },
+    "outages": [
+        {
+            "incident_id": 21902,
+            "latitude": 32.079103999681074,
+            "longitude": -110.35995100000547,
+            "city": "Benson",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-17 16:31:34 MST",
+            "etr": "2026-12-17 19:31:34 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21893,
+            "latitude": 31.539958324853124,
+            "longitude": -110.73131036488319,
+            "city": "Sierra Vista",
+            "customers": 9,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-17 14:38:31 MST",
+            "etr": "2026-12-17 17:38:31 MST",
+            "restored_time": null
+        }
+    ]
+}
