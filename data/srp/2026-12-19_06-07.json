@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-19 06:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 4
+    },
+    "outages": [
+        {
+            "latitude": 33.2234799971034,
+            "longitude": -111.563796858357,
+            "boundary": "N PAINTED DESERT  DR TO N KENWORTHY  RD AND W RED FERN  RD TO W COMBS  RD",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-19 05:51 MST",
+            "etr": "2026-12-19 07:49 MST"
+        }
+    ]
+}

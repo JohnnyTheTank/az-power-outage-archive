@@ -1,0 +1,159 @@
+{
+    "metadata": {
+        "provider": "PGE",
+        "scraped_at": "2026-12-19 06:07:24 MST",
+        "source": "PG&E Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 12,
+        "customers_affected": 104,
+        "total_customers": 5689538
+    },
+    "outages": [
+        {
+            "latitude": 38.001300976875335,
+            "longitude": -121.32238817531554,
+            "city": null,
+            "boundary": null,
+            "customers": 17,
+            "cause": "DAMGE UG CABLE",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-18 16:55:48 MST",
+            "etr": "2026-12-19 11:00:00 MST",
+            "incident_id": "432060"
+        },
+        {
+            "latitude": 37.604802339971684,
+            "longitude": -122.41983154780516,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": "REPLCE SRVC",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-18 19:39:59 MST",
+            "etr": "2026-12-19 17:00:00 MST",
+            "incident_id": "432114"
+        },
+        {
+            "latitude": 36.587835130643846,
+            "longitude": -121.84568038663349,
+            "city": null,
+            "boundary": null,
+            "customers": 14,
+            "cause": "BRKN UG EQUIPMNT",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-18 20:27:38 MST",
+            "etr": "2026-12-19 09:00:00 MST",
+            "incident_id": "432130"
+        },
+        {
+            "latitude": 37.79691948907448,
+            "longitude": -122.2042863963765,
+            "city": null,
+            "boundary": null,
+            "customers": 9,
+            "cause": "PLNND SHUTDOWN",
+            "comments": "Crew On Site",
+            "start_time": "2026-12-18 23:04:28 MST",
+            "etr": "2026-12-19 08:00:00 MST",
+            "incident_id": "432152"
+        },
+        {
+            "latitude": 39.238851110418096,
+            "longitude": -121.65539224078366,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": "EMERG REPAIRS",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-18 13:44:46 MST",
+            "etr": "2026-12-18 19:30:00 MST",
+            "incident_id": "431931"
+        },
+        {
+            "latitude": 37.24815409500794,
+            "longitude": -121.90248235325173,
+            "city": null,
+            "boundary": null,
+            "customers": 10,
+            "cause": "PLNND SHUTDOWN",
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-18 14:17:46 MST",
+            "etr": "2026-12-18 17:00:00 MST",
+            "incident_id": "431958"
+        },
+        {
+            "latitude": 37.79706149556417,
+            "longitude": -122.20455322476198,
+            "city": null,
+            "boundary": null,
+            "customers": 12,
+            "cause": "PLNND SHUTDOWN",
+            "comments": "Crew On Site",
+            "start_time": "2026-12-18 23:44:00 MST",
+            "etr": "2026-12-19 08:30:00 MST",
+            "incident_id": "432159"
+        },
+        {
+            "latitude": 37.65089154876721,
+            "longitude": -122.42090104065994,
+            "city": null,
+            "boundary": null,
+            "customers": 17,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-19 00:11:17 MST",
+            "etr": "2026-12-19 09:00:00 MST",
+            "incident_id": "432161"
+        },
+        {
+            "latitude": 36.74150156915327,
+            "longitude": -119.27704091692009,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-16 17:39:27 MST",
+            "etr": "2026-12-21 16:00:00 MST",
+            "incident_id": "430785"
+        },
+        {
+            "latitude": 37.646092726160646,
+            "longitude": -122.46144325809051,
+            "city": null,
+            "boundary": null,
+            "customers": 20,
+            "cause": "EMERG REPAIRS",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-18 20:20:20 MST",
+            "etr": "2026-12-19 16:21:00 MST",
+            "incident_id": "432128"
+        },
+        {
+            "latitude": 38.15121444535283,
+            "longitude": -122.27021388533373,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-19 05:51:43 MST",
+            "etr": null,
+            "incident_id": "432182"
+        },
+        {
+            "latitude": 37.557984705027806,
+            "longitude": -122.32932210576406,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": "REPLCE SRVC",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-18 18:32:19 MST",
+            "etr": "2026-12-19 18:00:00 MST",
+            "incident_id": "432098"
+        }
+    ]
+}
