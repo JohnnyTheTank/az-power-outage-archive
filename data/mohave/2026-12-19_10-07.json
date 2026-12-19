@@ -1,0 +1,235 @@
+{
+    "metadata": {
+        "provider": "MOHAVE",
+        "scraped_at": "2026-12-19 10:07:24 MST",
+        "source": "MOHAVE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 20,
+        "customers_affected": 90,
+        "total_customers": 47153
+    },
+    "outages": [
+        {
+            "latitude": 35.354051288087646,
+            "longitude": -113.72075915502776,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:07:41 MST",
+            "etr": null,
+            "incident_id": "351789"
+        },
+        {
+            "latitude": 35.422276935076695,
+            "longitude": -113.81404021414372,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:35:58 MST",
+            "etr": null,
+            "incident_id": "351810"
+        },
+        {
+            "latitude": 35.34383737805571,
+            "longitude": -113.73665035240606,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:18:07 MST",
+            "etr": null,
+            "incident_id": "351802"
+        },
+        {
+            "latitude": 35.44161509353536,
+            "longitude": -113.79518457632742,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:46:38 MST",
+            "etr": null,
+            "incident_id": "351813"
+        },
+        {
+            "latitude": 35.423623876268294,
+            "longitude": -113.81703160404024,
+            "customers": 25,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:11:37 MST",
+            "etr": null,
+            "incident_id": "351812"
+        },
+        {
+            "latitude": 35.3333583522551,
+            "longitude": -113.74112396252158,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:23:32 MST",
+            "etr": null,
+            "incident_id": "351804"
+        },
+        {
+            "latitude": 35.439902514485894,
+            "longitude": -113.7950498290348,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 09:06:40 MST",
+            "etr": null,
+            "incident_id": "351815"
+        },
+        {
+            "latitude": 35.42132527826625,
+            "longitude": -113.81179442593309,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:18:14 MST",
+            "etr": null,
+            "incident_id": "351803"
+        },
+        {
+            "latitude": 35.42100317649166,
+            "longitude": -113.81486666420521,
+            "customers": 2,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:14:57 MST",
+            "etr": null,
+            "incident_id": "351814"
+        },
+        {
+            "latitude": 35.41932676237134,
+            "longitude": -113.8167441431493,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:23:56 MST",
+            "etr": null,
+            "incident_id": "351805"
+        },
+        {
+            "latitude": 35.4213399192254,
+            "longitude": -113.80364670630502,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 09:07:04 MST",
+            "etr": null,
+            "incident_id": "351816"
+        },
+        {
+            "latitude": 35.34516364736811,
+            "longitude": -113.7410251478403,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:10:19 MST",
+            "etr": null,
+            "incident_id": "351792"
+        },
+        {
+            "latitude": 35.40241425884694,
+            "longitude": -113.76001553294925,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:10:12 MST",
+            "etr": null,
+            "incident_id": "351791"
+        },
+        {
+            "latitude": 35.451055580374216,
+            "longitude": -113.80940490727701,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:10:39 MST",
+            "etr": null,
+            "incident_id": "351793"
+        },
+        {
+            "latitude": 35.41799439089871,
+            "longitude": -113.78101814429489,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:12:40 MST",
+            "etr": null,
+            "incident_id": "351796"
+        },
+        {
+            "latitude": 35.11166246664402,
+            "longitude": -114.59630214681673,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Western Service Area",
+            "start_time": "2026-12-18 13:45:53 MST",
+            "etr": null,
+            "incident_id": "351785"
+        },
+        {
+            "latitude": 35.36841744989367,
+            "longitude": -113.72647244023555,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:14:15 MST",
+            "etr": null,
+            "incident_id": "351798"
+        },
+        {
+            "latitude": 35.33355622057356,
+            "longitude": -113.74390873990274,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:10:11 MST",
+            "etr": null,
+            "incident_id": "351790"
+        },
+        {
+            "latitude": 35.35237348191244,
+            "longitude": -113.72355291556175,
+            "customers": 24,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:07:27 MST",
+            "etr": null,
+            "incident_id": "351808"
+        },
+        {
+            "latitude": 35.42638357129663,
+            "longitude": -113.79944259077475,
+            "customers": 23,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-19 08:13:16 MST",
+            "etr": null,
+            "incident_id": "351818"
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-19 10:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 33
+    },
+    "outages": [
+        {
+            "latitude": 33.517922582743985,
+            "longitude": -112.33962597640308,
+            "city": "Litchfield Park",
+            "boundary": "San Miguel Ave. to Missouri Ave. and Dysart Rd. to 128th Dr.",
+            "customers": 33,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-19 02:23:00 MST",
+            "etr": "2026-12-19 05:15:00 MST"
+        }
+    ]
+}
