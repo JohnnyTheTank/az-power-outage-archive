@@ -1,0 +1,182 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-19 03:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 14,
+        "customers_affected": 1177
+    },
+    "outages": [
+        {
+            "latitude": 34.435002992637884,
+            "longitude": -119.61078305080204,
+            "city": "MONTECITO",
+            "boundary": "Santa Barbara County",
+            "customers": 2,
+            "cause": "Equipment Problems",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-18 14:32:52 MST",
+            "etr": "2026-12-19 08:00:00 MST",
+            "incident_id": "137117067"
+        },
+        {
+            "latitude": 33.96636524232455,
+            "longitude": -118.11184587537183,
+            "city": "PICO RIVERA",
+            "boundary": "Los Angeles County",
+            "customers": 492,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 19:58:54 MST",
+            "etr": "2026-12-19 07:00:00 MST",
+            "incident_id": "137065060"
+        },
+        {
+            "latitude": 34.055821389542594,
+            "longitude": -117.18310701514838,
+            "city": "REDLANDS",
+            "boundary": "San Bernardino County",
+            "customers": 21,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-18 21:44:53 MST",
+            "etr": "2026-12-19 07:30:00 MST",
+            "incident_id": "137118386"
+        },
+        {
+            "latitude": 33.90928470601422,
+            "longitude": -118.30058381560384,
+            "city": "GARDENA",
+            "boundary": "Los Angeles County",
+            "customers": 2,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-18 22:18:00 MST",
+            "etr": "2026-12-19 16:00:00 MST",
+            "incident_id": "137118484"
+        },
+        {
+            "latitude": 33.69821532544008,
+            "longitude": -117.92670223383041,
+            "city": "COSTA MESA",
+            "boundary": "Orange County",
+            "customers": 16,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 18:30:00 MST",
+            "etr": "2026-12-19 07:30:00 MST",
+            "incident_id": "137070440"
+        },
+        {
+            "latitude": 34.13856987569188,
+            "longitude": -116.37368249157298,
+            "city": "YUCCA VALLEY",
+            "boundary": "San Bernardino County",
+            "customers": 90,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 21:30:00 MST",
+            "etr": "2026-12-19 04:30:00 MST",
+            "incident_id": "137075489"
+        },
+        {
+            "latitude": 33.68752736148345,
+            "longitude": -117.97700642009734,
+            "city": "FOUNTAIN VALLEY",
+            "boundary": "Orange County",
+            "customers": 181,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 21:31:54 MST",
+            "etr": "2026-12-19 04:30:00 MST",
+            "incident_id": "137065710"
+        },
+        {
+            "latitude": 33.89811096198848,
+            "longitude": -118.24522151241612,
+            "city": "COMPTON",
+            "boundary": "Los Angeles County",
+            "customers": 24,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-18 22:17:45 MST",
+            "etr": "2026-12-19 06:00:00 MST",
+            "incident_id": "137118440"
+        },
+        {
+            "latitude": 33.87557036334087,
+            "longitude": -117.53140798134665,
+            "city": "CORONA",
+            "boundary": "Riverside County",
+            "customers": 51,
+            "cause": "Cable Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 23:00:00 MST",
+            "etr": "2026-12-19 09:00:00 MST",
+            "incident_id": "137115922"
+        },
+        {
+            "latitude": 33.96513655145675,
+            "longitude": -118.11383031761483,
+            "city": "PICO RIVERA",
+            "boundary": "Los Angeles County",
+            "customers": 4,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 19:00:00 MST",
+            "etr": "2026-12-19 07:00:00 MST",
+            "incident_id": "137065014"
+        },
+        {
+            "latitude": 33.70047060036702,
+            "longitude": -117.92595438994967,
+            "city": "COSTA MESA",
+            "boundary": "Orange County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 18:30:00 MST",
+            "etr": "2026-12-19 07:30:00 MST",
+            "incident_id": "137070382"
+        },
+        {
+            "latitude": 33.79202883178612,
+            "longitude": -116.49453365163605,
+            "city": "PALM SPRINGS",
+            "boundary": "Riverside County",
+            "customers": 71,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-19 02:30:00 MST",
+            "etr": "2026-12-19 07:30:00 MST",
+            "incident_id": "137081021"
+        },
+        {
+            "latitude": 33.980086977248625,
+            "longitude": -118.23986149777943,
+            "city": "FLORENCE-GRAHAM",
+            "boundary": "Los Angeles County",
+            "customers": 208,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 19:00:00 MST",
+            "etr": "2026-12-19 06:00:00 MST",
+            "incident_id": "137049403"
+        },
+        {
+            "latitude": 33.96766822605153,
+            "longitude": -118.115229370008,
+            "city": "DOWNEY",
+            "boundary": "Los Angeles County",
+            "customers": 14,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-18 19:59:00 MST",
+            "etr": "2026-12-19 07:00:00 MST",
+            "incident_id": "137065029"
+        }
+    ]
+}
