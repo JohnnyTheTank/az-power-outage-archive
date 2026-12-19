@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-18 22:07:04 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 14,
+        "total_customers": 45984
+    },
+    "outages": [
+        {
+            "latitude": 34.18618050353874,
+            "longitude": -110.02230529826444,
+            "customers": 14,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "1 - Lakeside",
+            "start_time": "2026-12-18 17:48:01 MST",
+            "etr": null,
+            "incident_id": "536571"
+        }
+    ]
+}
