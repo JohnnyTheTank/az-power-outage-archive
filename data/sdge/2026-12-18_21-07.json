@@ -1,0 +1,35 @@
+{
+    "metadata": {
+        "provider": "SDGE",
+        "scraped_at": "2026-12-18 21:07:04 MST",
+        "source": "SDGE Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 0,
+        "total_customers": 1554084
+    },
+    "outages": [
+        {
+            "latitude": 32.75565,
+            "longitude": -116.33166,
+            "customers": 0,
+            "cause": "The cause of the outage is unknown and still under investigation.",
+            "comments": null,
+            "start_time": "2026-12-18 15:05:00 MST",
+            "etr": "2026-12-19 00:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.7448,
+            "longitude": -116.32779,
+            "customers": 0,
+            "cause": "The cause of the outage is unknown and still under investigation.",
+            "comments": null,
+            "start_time": "2026-12-18 20:56:45 MST",
+            "etr": "2026-12-19 00:00:00 MST",
+            "incident_id": null
+        }
+    ]
+}
