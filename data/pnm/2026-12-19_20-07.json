@@ -1,0 +1,35 @@
+{
+    "metadata": {
+        "provider": "PNM",
+        "scraped_at": "2026-12-19 20:07:11 MST",
+        "source": "PNM Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 8,
+        "total_customers": 687694
+    },
+    "outages": [
+        {
+            "latitude": 34.65675,
+            "longitude": -106.7832,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-19 15:43:00 MST",
+            "etr": "2026-12-19 21:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.244,
+            "longitude": -106.68107,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Outage is pending crew assignment",
+            "start_time": "2026-12-19 17:06:00 MST",
+            "etr": "2026-12-19 22:15:00 MST",
+            "incident_id": null
+        }
+    ]
+}
