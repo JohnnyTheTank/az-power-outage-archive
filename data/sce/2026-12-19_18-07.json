@@ -1,0 +1,182 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-19 18:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 14,
+        "customers_affected": 681
+    },
+    "outages": [
+        {
+            "latitude": 35.12622702156211,
+            "longitude": -118.48738426134622,
+            "city": "GOLDEN HILLS",
+            "boundary": "Kern County",
+            "customers": 2,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-19 10:11:20 MST",
+            "etr": "2026-12-19 17:30:00 MST",
+            "incident_id": "136986500"
+        },
+        {
+            "latitude": 34.09042905661618,
+            "longitude": -118.15462338779184,
+            "city": "ALHAMBRA",
+            "boundary": "Los Angeles County",
+            "customers": 10,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-19 17:04:51 MST",
+            "etr": "2026-12-19 19:00:00 MST",
+            "incident_id": "137122074"
+        },
+        {
+            "latitude": 33.909119425243524,
+            "longitude": -118.30260019295518,
+            "city": "GARDENA",
+            "boundary": "Los Angeles County",
+            "customers": 12,
+            "cause": "Traffic Accident",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-18 11:06:04 MST",
+            "etr": "2026-12-19 19:00:00 MST",
+            "incident_id": "137118963"
+        },
+        {
+            "latitude": 34.028653471432754,
+            "longitude": -117.6691401744311,
+            "city": "CHINO",
+            "boundary": "San Bernardino County",
+            "customers": 28,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-19 09:58:00 MST",
+            "etr": "2026-12-19 19:30:00 MST",
+            "incident_id": "137120527"
+        },
+        {
+            "latitude": 34.63914457565235,
+            "longitude": -117.85372194401677,
+            "city": "LAKE LOS ANGELES",
+            "boundary": "Los Angeles County",
+            "customers": 17,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-19 12:10:35 MST",
+            "etr": "2026-12-20 02:30:00 MST",
+            "incident_id": "137120990"
+        },
+        {
+            "latitude": 34.439236894363155,
+            "longitude": -119.26555910191274,
+            "city": "OJAI",
+            "boundary": "Ventura County",
+            "customers": 182,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-19 10:00:00 MST",
+            "etr": "2026-12-19 19:00:00 MST",
+            "incident_id": "137070881"
+        },
+        {
+            "latitude": 33.72866329715944,
+            "longitude": -117.01439870121192,
+            "city": "HEMET",
+            "boundary": "Riverside County",
+            "customers": 2,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-19 10:00:00 MST",
+            "etr": "2026-12-19 18:00:00 MST",
+            "incident_id": "137070644"
+        },
+        {
+            "latitude": 36.02661746321271,
+            "longitude": -118.80099814199929,
+            "city": "Unincorporated Area",
+            "boundary": "Tulare County",
+            "customers": 1,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-19 16:24:31 MST",
+            "etr": "2026-12-19 19:30:00 MST",
+            "incident_id": "137121987"
+        },
+        {
+            "latitude": 34.1561758845324,
+            "longitude": -118.06494696339514,
+            "city": "ARCADIA",
+            "boundary": "Los Angeles County",
+            "customers": 8,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-19 09:11:35 MST",
+            "etr": "2026-12-19 19:00:00 MST",
+            "incident_id": "137120392"
+        },
+        {
+            "latitude": 33.89811096198848,
+            "longitude": -118.24522151241612,
+            "city": "COMPTON",
+            "boundary": "Los Angeles County",
+            "customers": 24,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-18 22:17:45 MST",
+            "etr": "2026-12-19 20:00:00 MST",
+            "incident_id": "137118440"
+        },
+        {
+            "latitude": 34.591096894448114,
+            "longitude": -117.73343373568437,
+            "city": "Unincorporated Area",
+            "boundary": "Los Angeles County",
+            "customers": 223,
+            "cause": "Analyzing Problem",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-19 16:13:09 MST",
+            "etr": null,
+            "incident_id": "137121773"
+        },
+        {
+            "latitude": 34.14540038602029,
+            "longitude": -117.76665508419796,
+            "city": "LA VERNE",
+            "boundary": "Los Angeles County",
+            "customers": 61,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-19 09:00:00 MST",
+            "etr": "2026-12-19 21:30:03 MST",
+            "incident_id": "137075908"
+        },
+        {
+            "latitude": 34.660118156076535,
+            "longitude": -118.38659818318466,
+            "city": "Unincorporated Area",
+            "boundary": "Los Angeles County",
+            "customers": 0,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-19 17:39:24 MST",
+            "etr": "2026-12-19 17:30:00 MST",
+            "incident_id": "136979678"
+        },
+        {
+            "latitude": 33.995293207445144,
+            "longitude": -118.03981851930988,
+            "city": "WHITTIER",
+            "boundary": "Los Angeles County",
+            "customers": 111,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-19 10:00:00 MST",
+            "etr": "2026-12-19 20:00:00 MST",
+            "incident_id": "137065830"
+        }
+    ]
+}
