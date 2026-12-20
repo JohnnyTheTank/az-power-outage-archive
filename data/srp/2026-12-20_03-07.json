@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-20 03:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1023
+    },
+    "outages": [
+        {
+            "latitude": 33.364058932252846,
+            "longitude": -112.2028403589025,
+            "boundary": "S 79TH  AVE TO S 51ST  AVE AND W BASELINE  RD TO W OLNEY  AVE",
+            "customers": 1023,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-20 02:13 MST",
+            "etr": "2026-12-20 04:12 MST"
+        }
+    ]
+}
